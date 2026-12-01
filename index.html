@@ -8,7 +8,7 @@
     <meta name="description"
         content="Clases de inglés online 1 a 1 con Kilvin Romero (C1 EF SET, Máster en Educación). Niños, inglés general, plan personalizado e inglés aeronáutico. Primera clase gratis con prueba de diagnóstico.">
     <meta name="author" content="Kilvin Romero">
-    <meta name="theme-color" content="#1e1b4b">
+    <meta name="theme-color" content="#2a3322">
     <link rel="canonical" href="https://learningwkil.github.io/learningwkil/">
 
     <!-- Open Graph: vista previa al compartir en WhatsApp, Facebook, etc. -->
@@ -51,17 +51,18 @@
                     colors: {
                         wa: '#25D366',
                         waHover: '#1ebe57',
-                        // Cambiamos el gris sobrio por un índigo profundo y elegante
+                        // Paleta basada en la identidad visual de Learning w' Kil (koala)
                         agency: {
-                            50: '#f5f7ff',
-                            100: '#ebf0fe',
-                            800: '#2e3856',
-                            900: '#1e1b4b', // Indigo 950 - Cálido y premium
+                            50: '#faf7f1',  // crema (fondo de los PDF)
+                            100: '#f1ebdf', // arena clara
+                            200: '#ddd3c1', // arena
+                            800: '#3d4a33', // oliva profundo (hover)
+                            900: '#2a3322', // oliva casi negro: títulos y secciones oscuras
                         },
                         brand: {
-                            light: '#d1fae5',
-                            DEFAULT: '#10b981', // Emerald vibrante
-                            dark: '#059669'
+                            light: '#e4ecd8',
+                            DEFAULT: '#4d7133', // verde del logo
+                            dark: '#3e5c29'
                         }
                     }
                 }
@@ -77,7 +78,7 @@
         .glass-nav {
             background: rgba(255, 255, 255, 0.95);
             backdrop-filter: blur(12px);
-            border-bottom: 1px solid rgba(30, 27, 75, 0.05);
+            border-bottom: 1px solid rgba(42, 51, 34, 0.08);
         }
 
         /* Modal Animations */
@@ -117,7 +118,7 @@
 
         /* Gradientes para dar vida */
         .bg-gradient-hero {
-            background: linear-gradient(135deg, #f5f7ff 0%, #e0e7ff 100%);
+            background: linear-gradient(135deg, #faf7f1 0%, #efe7d8 100%);
         }
 
         .faq summary {
@@ -129,7 +130,7 @@
         }
 
         .bg-gradient-cta {
-            background: linear-gradient(135deg, #1e1b4b 0%, #312e81 100%);
+            background: linear-gradient(135deg, #2a3322 0%, #3e5c29 100%);
         }
     </style>
 </head>
@@ -166,7 +167,7 @@
                     <a href="#faq" class="text-sm font-semibold text-slate-600 hover:text-brand transition-colors">Preguntas</a>
                     <a href="https://wa.me/573194884943?text=Hola%20Kil,%20quiero%20agendar%20mi%20primera%20clase%20gratis."
                         target="_blank" rel="noopener"
-                        class="bg-agency-900 hover:bg-indigo-800 text-white text-sm px-5 py-2.5 rounded-xl font-semibold transition-colors">
+                        class="bg-agency-900 hover:bg-agency-800 text-white text-sm px-5 py-2.5 rounded-xl font-semibold transition-colors">
                         Clase gratis
                     </a>
                 </div>
@@ -198,7 +199,7 @@
             class="absolute top-0 right-0 -translate-y-12 translate-x-1/3 w-96 h-96 bg-brand-light rounded-full blur-3xl opacity-60">
         </div>
         <div
-            class="absolute bottom-0 left-0 translate-y-1/3 -translate-x-1/3 w-96 h-96 bg-blue-200 rounded-full blur-3xl opacity-60">
+            class="absolute bottom-0 left-0 translate-y-1/3 -translate-x-1/3 w-96 h-96 bg-teal-200 rounded-full blur-3xl opacity-60">
         </div>
 
         <div
@@ -206,7 +207,7 @@
 
             <div class="flex-1 text-center lg:text-left">
                 <div
-                    class="inline-flex items-center gap-2 bg-white border border-blue-100 text-blue-700 px-4 py-2 rounded-full text-xs font-bold mb-8 shadow-sm tracking-wide uppercase">
+                    class="inline-flex items-center gap-2 bg-white border border-teal-100 text-teal-700 px-4 py-2 rounded-full text-xs font-bold mb-8 shadow-sm tracking-wide uppercase">
                     <i data-lucide="check-circle-2" class="w-4 h-4 text-brand"></i>
                     Enfoque comunicativo y práctico
                 </div>
@@ -226,11 +227,11 @@
                 <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
                     <a href="https://wa.me/573194884943?text=Hola%20Kil,%20quiero%20agendar%20mi%20primera%20clase%20gratis."
                         target="_blank" rel="noopener"
-                        class="w-full sm:w-auto bg-agency-900 hover:bg-indigo-800 text-white text-lg px-8 py-4 rounded-xl font-medium shadow-xl shadow-indigo-900/20 transition-all hover:-translate-y-1 flex items-center justify-center gap-3">
+                        class="w-full sm:w-auto bg-agency-900 hover:bg-agency-800 text-white text-lg px-8 py-4 rounded-xl font-medium shadow-xl shadow-agency-900/20 transition-all hover:-translate-y-1 flex items-center justify-center gap-3">
                         Agenda tu primera clase gratis <i data-lucide="arrow-right" class="w-5 h-5"></i>
                     </a>
                     <a href="#como-funciona"
-                        class="w-full sm:w-auto bg-white hover:bg-agency-50 text-agency-900 text-lg px-8 py-4 rounded-xl font-medium border border-indigo-100 transition-colors flex items-center justify-center gap-2">
+                        class="w-full sm:w-auto bg-white hover:bg-agency-50 text-agency-900 text-lg px-8 py-4 rounded-xl font-medium border border-agency-100 transition-colors flex items-center justify-center gap-2">
                         Cómo funciona
                     </a>
                 </div>
@@ -240,9 +241,9 @@
             </div>
 
             <div class="flex-1 w-full max-w-lg lg:max-w-none relative mt-12 lg:mt-0">
-                <div class="bg-white p-2 rounded-[2rem] shadow-2xl shadow-indigo-900/10 border border-white">
+                <div class="bg-white p-2 rounded-[2rem] shadow-2xl shadow-agency-900/10 border border-white">
                     <div
-                        class="bg-agency-50 rounded-[1.5rem] flex flex-col items-center justify-center relative overflow-hidden border border-blue-100/50 p-8 lg:p-6 lg:aspect-[4/3]">
+                        class="bg-agency-50 rounded-[1.5rem] flex flex-col items-center justify-center relative overflow-hidden border border-teal-100/50 p-8 lg:p-6 lg:aspect-[4/3]">
                         <img src="Img/logo.jpg" alt="Kilvin Romero, profesor de inglés de Learning w' Kil"
                             width="288" height="288" fetchpriority="high"
                             class="w-64 h-64 lg:w-72 lg:h-72 object-cover rounded-full mb-4 shadow-2xl border-4 border-white transform hover:scale-105 transition-transform duration-500">
@@ -255,7 +256,7 @@
                             </div>
                             <div
                                 class="bg-white px-4 py-2 rounded-xl shadow-sm text-sm font-bold text-agency-900 flex items-center gap-2">
-                                <i data-lucide="users" class="w-4 h-4 text-blue-600"></i> +60 estudiantes
+                                <i data-lucide="users" class="w-4 h-4 text-teal-600"></i> +60 estudiantes
                             </div>
                             <div
                                 class="bg-white px-4 py-2 rounded-xl shadow-sm text-sm font-bold text-agency-900 flex items-center gap-2">
@@ -263,7 +264,7 @@
                             </div>
                             <div
                                 class="bg-white px-4 py-2 rounded-xl shadow-sm text-sm font-bold text-agency-900 flex items-center gap-2">
-                                <i data-lucide="badge-check" class="w-4 h-4 text-purple-600"></i> Inglés C1 (EF SET)
+                                <i data-lucide="badge-check" class="w-4 h-4 text-orange-600"></i> Inglés C1 (EF SET)
                             </div>
                         </div>
                     </div>
@@ -300,7 +301,7 @@
                 <div
                     class="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition-shadow group">
                     <div
-                        class="w-14 h-14 bg-blue-100 rounded-2xl flex items-center justify-center mb-6 text-blue-600 group-hover:scale-110 transition-transform">
+                        class="w-14 h-14 bg-teal-100 rounded-2xl flex items-center justify-center mb-6 text-teal-600 group-hover:scale-110 transition-transform">
                         <i data-lucide="headphones" class="w-7 h-7"></i>
                     </div>
                     <h4 class="font-bold text-agency-900 text-lg mb-3">Comprensión natural</h4>
@@ -312,7 +313,7 @@
                 <div
                     class="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition-shadow group">
                     <div
-                        class="w-14 h-14 bg-purple-100 rounded-2xl flex items-center justify-center mb-6 text-purple-600 group-hover:scale-110 transition-transform">
+                        class="w-14 h-14 bg-orange-100 rounded-2xl flex items-center justify-center mb-6 text-orange-600 group-hover:scale-110 transition-transform">
                         <i data-lucide="briefcase" class="w-7 h-7"></i>
                     </div>
                     <h4 class="font-bold text-agency-900 text-lg mb-3">Expresión profesional</h4>
@@ -339,7 +340,7 @@
     </section>
 
     <!-- ABOUT ME -->
-    <section id="sobre-mi" class="scroll-mt-20 py-24 bg-agency-50 border-y border-blue-100/50">
+    <section id="sobre-mi" class="scroll-mt-20 py-24 bg-agency-50 border-y border-teal-100/50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
 
@@ -370,12 +371,12 @@
                                         class="w-4 h-4 text-brand"></i></div> Máster en Educación
                             </li>
                             <li class="flex items-center gap-3">
-                                <div class="p-2 bg-blue-100 rounded-lg"><i data-lucide="brain"
-                                        class="w-4 h-4 text-blue-600"></i></div> Diplomado en Neurotecnología Educativa.
+                                <div class="p-2 bg-teal-100 rounded-lg"><i data-lucide="brain"
+                                        class="w-4 h-4 text-teal-600"></i></div> Diplomado en Neurotecnología Educativa.
                             </li>
                             <li class="flex items-center gap-3">
-                                <div class="p-2 bg-purple-100 rounded-lg"><i data-lucide="focus"
-                                        class="w-4 h-4 text-purple-600"></i></div> Diplomado en educación de estudiantes
+                                <div class="p-2 bg-orange-100 rounded-lg"><i data-lucide="focus"
+                                        class="w-4 h-4 text-orange-600"></i></div> Diplomado en educación de estudiantes
                                 con TDAH.
                             </li>
                             <li class="flex items-center gap-3">
@@ -394,7 +395,7 @@
 
                 <div class="relative mt-12 lg:mt-0">
                     <div
-                        class="bg-white rounded-[2rem] shadow-xl shadow-indigo-900/5 flex flex-col items-center justify-center relative overflow-hidden border border-slate-100 p-8 lg:aspect-square">
+                        class="bg-white rounded-[2rem] shadow-xl shadow-agency-900/5 flex flex-col items-center justify-center relative overflow-hidden border border-slate-100 p-8 lg:aspect-square">
                         <div
                             class="w-64 h-64 lg:w-80 lg:h-80 mb-6 rounded-full overflow-hidden border-4 border-agency-50 shadow-inner">
                             <img src="Img/img2.jpeg" alt="Kilvin Romero sonriendo" width="678" height="904"
@@ -431,7 +432,7 @@
                                 class="w-6 h-6 text-brand"></i></div>
                         <h4 class="text-xl font-bold">Zoom + Notion</h4>
                     </div>
-                    <p class="text-indigo-100 text-sm leading-relaxed">
+                    <p class="text-agency-100 text-sm leading-relaxed">
                         Clases estructuradas e interactivas en vivo. Tus notas, vocabulario nuevo, correcciones y
                         registro de progreso quedan organizados de forma permanente en tu espacio personal de Notion.
                     </p>
@@ -440,11 +441,11 @@
                 <div
                     class="bg-white/5 backdrop-blur-sm p-8 rounded-2xl border border-white/10 hover:bg-white/10 transition-colors">
                     <div class="flex items-center gap-4 mb-4">
-                        <div class="bg-blue-500/20 p-3 rounded-xl"><i data-lucide="user-check"
-                                class="w-6 h-6 text-blue-400"></i></div>
+                        <div class="bg-teal-500/20 p-3 rounded-xl"><i data-lucide="user-check"
+                                class="w-6 h-6 text-teal-400"></i></div>
                         <h4 class="text-xl font-bold">Coaching Personalizado</h4>
                     </div>
-                    <p class="text-indigo-100 text-sm leading-relaxed">
+                    <p class="text-agency-100 text-sm leading-relaxed">
                         Adaptación total al estudiante. Avanzamos a tu ritmo, basándonos en tus metas específicas y
                         necesidades. Cada clase está diseñada exclusivamente a tu medida.
                     </p>
@@ -453,11 +454,11 @@
                 <div
                     class="bg-white/5 backdrop-blur-sm p-8 rounded-2xl border border-white/10 hover:bg-white/10 transition-colors">
                     <div class="flex items-center gap-4 mb-4">
-                        <div class="bg-purple-500/20 p-3 rounded-xl"><i data-lucide="target"
-                                class="w-6 h-6 text-purple-400"></i></div>
+                        <div class="bg-orange-500/20 p-3 rounded-xl"><i data-lucide="target"
+                                class="w-6 h-6 text-orange-400"></i></div>
                         <h4 class="text-xl font-bold">Inglés por Objetivos</h4>
                     </div>
-                    <p class="text-indigo-100 text-sm leading-relaxed">
+                    <p class="text-agency-100 text-sm leading-relaxed">
                         Desarrollo por competencias reales. Te preparamos con el idioma exacto que necesitas para la
                         universidad, proyectos puntuales o para enfrentar retos profesionales.
                     </p>
@@ -470,7 +471,7 @@
                                 class="w-6 h-6 text-amber-400"></i></div>
                         <h4 class="text-xl font-bold">1 hora, 80% hablando</h4>
                     </div>
-                    <p class="text-indigo-100 text-sm leading-relaxed">
+                    <p class="text-agency-100 text-sm leading-relaxed">
                         Cada clase dura una hora y la mayor parte del tiempo eres tú quien habla. Corrijo sobre la
                         marcha y cada semana tienes ejercicios y pequeñas evaluaciones para medir tu avance.
                     </p>
@@ -489,28 +490,28 @@
             </div>
 
             <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                <li class="relative bg-agency-50 p-8 rounded-2xl border border-blue-100/60">
+                <li class="relative bg-agency-50 p-8 rounded-2xl border border-teal-100/60">
                     <span class="absolute -top-4 left-8 w-9 h-9 rounded-full bg-brand text-white font-brand font-bold flex items-center justify-center shadow-md">1</span>
                     <i data-lucide="gift" class="w-7 h-7 text-brand mb-4 mt-2"></i>
                     <h4 class="font-bold text-agency-900 text-lg mb-2">Clase gratis</h4>
                     <p class="text-slate-600 text-sm leading-relaxed">50 minutos para conocernos: te explico mi metodología
                         y forma de trabajo, y hacemos una prueba de diagnóstico de tu nivel.</p>
                 </li>
-                <li class="relative bg-agency-50 p-8 rounded-2xl border border-blue-100/60">
+                <li class="relative bg-agency-50 p-8 rounded-2xl border border-teal-100/60">
                     <span class="absolute -top-4 left-8 w-9 h-9 rounded-full bg-brand text-white font-brand font-bold flex items-center justify-center shadow-md">2</span>
-                    <i data-lucide="map" class="w-7 h-7 text-blue-600 mb-4 mt-2"></i>
+                    <i data-lucide="map" class="w-7 h-7 text-teal-600 mb-4 mt-2"></i>
                     <h4 class="font-bold text-agency-900 text-lg mb-2">Tu plan a medida</h4>
                     <p class="text-slate-600 text-sm leading-relaxed">Definimos tus objetivos (un examen, tu trabajo,
                         un viaje o tu día a día) y armamos el plan de estudio, la frecuencia y el horario contigo.</p>
                 </li>
-                <li class="relative bg-agency-50 p-8 rounded-2xl border border-blue-100/60">
+                <li class="relative bg-agency-50 p-8 rounded-2xl border border-teal-100/60">
                     <span class="absolute -top-4 left-8 w-9 h-9 rounded-full bg-brand text-white font-brand font-bold flex items-center justify-center shadow-md">3</span>
-                    <i data-lucide="repeat" class="w-7 h-7 text-purple-600 mb-4 mt-2"></i>
+                    <i data-lucide="repeat" class="w-7 h-7 text-orange-600 mb-4 mt-2"></i>
                     <h4 class="font-bold text-agency-900 text-lg mb-2">Práctica semanal</h4>
                     <p class="text-slate-600 text-sm leading-relaxed">Clases en vivo por Zoom, ejercicios y pequeñas
                         evaluaciones cada semana. Todo queda organizado en tu espacio de Notion.</p>
                 </li>
-                <li class="relative bg-agency-50 p-8 rounded-2xl border border-blue-100/60">
+                <li class="relative bg-agency-50 p-8 rounded-2xl border border-teal-100/60">
                     <span class="absolute -top-4 left-8 w-9 h-9 rounded-full bg-brand text-white font-brand font-bold flex items-center justify-center shadow-md">4</span>
                     <i data-lucide="trending-up" class="w-7 h-7 text-amber-500 mb-4 mt-2"></i>
                     <h4 class="font-bold text-agency-900 text-lg mb-2">Seguimiento y logros</h4>
@@ -522,7 +523,7 @@
             <div class="text-center mt-12">
                 <a href="https://wa.me/573194884943?text=Hola%20Kil,%20quiero%20agendar%20mi%20primera%20clase%20gratis."
                     target="_blank" rel="noopener"
-                    class="inline-flex items-center gap-3 bg-agency-900 hover:bg-indigo-800 text-white px-8 py-4 rounded-xl font-semibold shadow-lg shadow-indigo-900/20 transition-all hover:-translate-y-1">
+                    class="inline-flex items-center gap-3 bg-agency-900 hover:bg-agency-800 text-white px-8 py-4 rounded-xl font-semibold shadow-lg shadow-agency-900/20 transition-all hover:-translate-y-1">
                     Quiero mi clase gratis <i data-lucide="arrow-right" class="w-5 h-5"></i>
                 </a>
             </div>
@@ -530,7 +531,7 @@
     </section>
 
     <!-- PLANS -->
-    <section id="planes" class="scroll-mt-20 py-24 bg-agency-50 border-y border-blue-100/50">
+    <section id="planes" class="scroll-mt-20 py-24 bg-agency-50 border-y border-teal-100/50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-16">
                 <h2 class="text-brand font-bold tracking-widest uppercase text-sm mb-3">Programas</h2>
@@ -566,12 +567,12 @@
                     </div>
                 </div>
 
-                <div class="bg-white rounded-2xl p-8 border border-slate-200 hover:border-blue-400/50 hover:shadow-lg transition-all cursor-pointer group flex flex-col justify-between"
+                <div class="bg-white rounded-2xl p-8 border border-slate-200 hover:border-teal-400/50 hover:shadow-lg transition-all cursor-pointer group flex flex-col justify-between"
                     data-modal-trigger="modal-general">
                     <div>
                         <div class="flex justify-between items-center mb-6">
                             <div
-                                class="w-14 h-14 bg-blue-100 rounded-2xl flex items-center justify-center text-blue-600 group-hover:scale-110 transition-transform">
+                                class="w-14 h-14 bg-teal-100 rounded-2xl flex items-center justify-center text-teal-600 group-hover:scale-110 transition-transform">
                                 <i data-lucide="users" class="w-7 h-7"></i>
                             </div>
                             <span
@@ -579,42 +580,42 @@
                                 & Adultos</span>
                         </div>
                         <h4 class="text-2xl font-bold text-agency-900">General English</h4>
-                        <p class="text-blue-600 font-semibold text-sm mb-3">Inglés conversacional</p>
+                        <p class="text-teal-600 font-semibold text-sm mb-3">Inglés conversacional</p>
                         <p class="text-slate-500 mb-6 text-sm font-medium">Inglés para la vida diaria. Gana seguridad
                             para conversar, viajar o consumir contenido fluidamente.</p>
                     </div>
                     <div class="pt-6 border-t border-slate-100 flex justify-between items-center">
-                        <span class="text-agency-900 font-bold text-sm group-hover:text-blue-600 transition-colors">Ver
+                        <span class="text-agency-900 font-bold text-sm group-hover:text-teal-600 transition-colors">Ver
                             información</span>
                         <i data-lucide="arrow-right"
-                            class="w-5 h-5 text-slate-400 group-hover:text-blue-600 group-hover:translate-x-1 transition-all"></i>
+                            class="w-5 h-5 text-slate-400 group-hover:text-teal-600 group-hover:translate-x-1 transition-all"></i>
                     </div>
                 </div>
 
-                <div class="bg-white rounded-2xl p-8 border border-slate-200 hover:border-purple-400/50 hover:shadow-lg transition-all cursor-pointer group flex flex-col justify-between"
+                <div class="bg-white rounded-2xl p-8 border border-slate-200 hover:border-orange-400/50 hover:shadow-lg transition-all cursor-pointer group flex flex-col justify-between"
                     data-modal-trigger="modal-personalizado">
                     <div>
                         <div class="flex justify-between items-center mb-6">
                             <div
-                                class="w-14 h-14 bg-purple-100 rounded-2xl flex items-center justify-center text-purple-600 group-hover:scale-110 transition-transform">
+                                class="w-14 h-14 bg-orange-100 rounded-2xl flex items-center justify-center text-orange-600 group-hover:scale-110 transition-transform">
                                 <i data-lucide="sliders-horizontal" class="w-7 h-7"></i>
                             </div>
                             <span
-                                class="bg-purple-100 text-purple-800 text-xs font-bold px-3 py-1.5 rounded uppercase tracking-wider">A
+                                class="bg-orange-100 text-orange-800 text-xs font-bold px-3 py-1.5 rounded uppercase tracking-wider">A
                                 tu medida</span>
                         </div>
                         <h4 class="text-2xl font-bold text-agency-900">Plan Personalizado</h4>
-                        <p class="text-purple-600 font-semibold text-sm mb-3">Clases 100% a tu medida</p>
+                        <p class="text-orange-600 font-semibold text-sm mb-3">Clases 100% a tu medida</p>
                         <p class="text-slate-500 mb-6 text-sm font-medium">Si quieres aprender algo específico: inglés
                             para el trabajo, universidad, entrevistas o viajes. Adaptación total a tus metas y ritmo de
                             aprendizaje.</p>
                     </div>
                     <div class="pt-6 border-t border-slate-100 flex justify-between items-center">
                         <span
-                            class="text-agency-900 font-bold text-sm group-hover:text-purple-600 transition-colors">Ver
+                            class="text-agency-900 font-bold text-sm group-hover:text-orange-600 transition-colors">Ver
                             información</span>
                         <i data-lucide="arrow-right"
-                            class="w-5 h-5 text-slate-400 group-hover:text-purple-600 group-hover:translate-x-1 transition-all"></i>
+                            class="w-5 h-5 text-slate-400 group-hover:text-orange-600 group-hover:translate-x-1 transition-all"></i>
                     </div>
                 </div>
 
@@ -708,7 +709,7 @@
                         y fáciles de entender. Me ayudaron a preparar mis entrevistas y perdí el miedo a equivocarme.
                         La estructura es excelente."</p>
                     <div class="flex items-center gap-4">
-                        <div class="w-11 h-11 rounded-full bg-blue-100 text-blue-700 font-brand font-bold flex items-center justify-center" aria-hidden="true">A</div>
+                        <div class="w-11 h-11 rounded-full bg-teal-100 text-teal-700 font-brand font-bold flex items-center justify-center" aria-hidden="true">A</div>
                         <div>
                             <p class="font-bold text-agency-900 text-sm">Andrea</p>
                             <p class="text-xs text-brand uppercase tracking-wider font-bold">Estudiante universitaria
@@ -721,7 +722,7 @@
     </section>
 
     <!-- FAQ -->
-    <section id="faq" class="scroll-mt-20 py-24 bg-agency-50 border-t border-blue-100/50">
+    <section id="faq" class="scroll-mt-20 py-24 bg-agency-50 border-t border-teal-100/50">
         <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-12">
                 <h2 class="text-brand font-bold tracking-widest uppercase text-sm mb-3">Preguntas frecuentes</h2>
@@ -808,13 +809,13 @@
         <div class="max-w-2xl mx-auto relative z-10">
             <h2 class="text-3xl md:text-5xl font-brand font-extrabold text-white mb-6 tracking-tight">Comienza hoy tu
                 proceso en inglés</h2>
-            <p class="text-lg text-indigo-100 mb-10 font-medium">Agenda tu primera clase gratis y diseñemos juntos el
+            <p class="text-lg text-agency-100 mb-10 font-medium">Agenda tu primera clase gratis y diseñemos juntos el
                 plan adecuado para alcanzar tus objetivos.</p>
             <a href="https://wa.me/573194884943?text=Hola%20Kil,%20quiero%20agendar%20mi%20primera%20clase%20gratis." target="_blank" rel="noopener"
-                class="inline-flex items-center gap-3 bg-brand hover:bg-brand-dark text-white text-lg px-10 py-4 rounded-xl font-bold shadow-xl shadow-brand/20 transition-all hover:-translate-y-1 w-full sm:w-auto justify-center">
+                class="inline-flex items-center gap-3 bg-agency-50 hover:bg-white text-agency-900 text-lg px-10 py-4 rounded-xl font-bold shadow-xl shadow-black/20 transition-all hover:-translate-y-1 w-full sm:w-auto justify-center">
                 Reserva tu clase gratis <i data-lucide="arrow-right" class="w-5 h-5"></i>
             </a>
-            <p class="mt-4 text-sm text-indigo-200">50 minutos · Prueba de diagnóstico incluida</p>
+            <p class="mt-4 text-sm text-agency-200">50 minutos · Prueba de diagnóstico incluida</p>
         </div>
     </section>
 
@@ -834,11 +835,11 @@
                 <!-- MAILTO LINK MEJORADO -->
                 <a href="mailto:learningwkil@gmail.com?subject=Quiero%20agendar%20mi%20clase%20de%20ingl%C3%A9s&body=Hola%20Kil,%20estoy%20interesado/a%20en%20tus%20clases%20y%20me%20gustar%C3%ADa%20recibir%20m%C3%A1s%20informaci%C3%B3n."
                     target="_blank" rel="noopener" class="hover:text-brand transition-colors flex items-center gap-2">
-                    <i data-lucide="mail" class="w-4 h-4 text-blue-500"></i> learningwkil@gmail.com
+                    <i data-lucide="mail" class="w-4 h-4 text-teal-500"></i> learningwkil@gmail.com
                 </a>
                 <a href="https://instagram.com/learningw_kil" target="_blank" rel="noopener"
                     class="hover:text-brand transition-colors flex items-center gap-2">
-                    <i data-lucide="instagram" class="w-4 h-4 text-purple-500"></i> @learningw_kil
+                    <i data-lucide="instagram" class="w-4 h-4 text-orange-500"></i> @learningw_kil
                 </a>
             </div>
         </div>
@@ -862,7 +863,7 @@
 
             <div class="p-6 border-t border-slate-100 bg-white sticky bottom-0 z-20">
                 <a id="modal-cta" href="#" target="_blank" rel="noopener"
-                    class="bg-agency-900 hover:bg-indigo-800 text-white px-6 py-4 rounded-xl font-bold transition-transform hover:-translate-y-1 w-full flex items-center justify-center gap-2 text-lg shadow-lg shadow-indigo-900/20">
+                    class="bg-agency-900 hover:bg-agency-800 text-white px-6 py-4 rounded-xl font-bold transition-transform hover:-translate-y-1 w-full flex items-center justify-center gap-2 text-lg shadow-lg shadow-agency-900/20">
                     Reserva tu clase
                 </a>
             </div>
@@ -907,8 +908,8 @@
 
         <!-- GENERAL -->
         <div id="content-general">
-            <div class="bg-blue-50 p-8 pb-6 border-b border-blue-100">
-                <p class="text-blue-600 font-bold text-xs uppercase tracking-widest mb-2">Jóvenes y Adultos</p>
+            <div class="bg-teal-50 p-8 pb-6 border-b border-teal-100">
+                <p class="text-teal-600 font-bold text-xs uppercase tracking-widest mb-2">Jóvenes y Adultos</p>
                 <h3 class="text-3xl font-brand font-extrabold text-agency-900">General English</h3>
             </div>
             <div class="p-8 space-y-6">
@@ -938,13 +939,13 @@
                 <div>
                     <h4 class="font-bold text-agency-900 mb-3 text-sm">Después del nivel inicial puedes enfocarte en:</h4>
                     <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
-                        <li class="bg-blue-50 rounded-lg p-3"><strong class="text-agency-900">Inglés conversacional:</strong>
+                        <li class="bg-teal-50 rounded-lg p-3"><strong class="text-agency-900">Inglés conversacional:</strong>
                             <span class="text-slate-600">seguridad y fluidez en cualquier contexto cotidiano.</span></li>
-                        <li class="bg-blue-50 rounded-lg p-3"><strong class="text-agency-900">Turismo y viajes:</strong>
+                        <li class="bg-teal-50 rounded-lg p-3"><strong class="text-agency-900">Turismo y viajes:</strong>
                             <span class="text-slate-600">aeropuertos, hoteles, transporte y restaurantes.</span></li>
-                        <li class="bg-blue-50 rounded-lg p-3"><strong class="text-agency-900">Vida diaria:</strong>
+                        <li class="bg-teal-50 rounded-lg p-3"><strong class="text-agency-900">Vida diaria:</strong>
                             <span class="text-slate-600">conversar con amigos, entender series, canciones y redes.</span></li>
-                        <li class="bg-blue-50 rounded-lg p-3"><strong class="text-agency-900">Laboral básico:</strong>
+                        <li class="bg-teal-50 rounded-lg p-3"><strong class="text-agency-900">Laboral básico:</strong>
                             <span class="text-slate-600">llamadas, correos sencillos y entrevistas iniciales.</span></li>
                     </ul>
                 </div>
@@ -953,8 +954,8 @@
 
         <!-- PERSONALIZADO -->
         <div id="content-personalizado">
-            <div class="bg-purple-50 p-8 pb-6 border-b border-purple-100">
-                <p class="text-purple-600 font-bold text-xs uppercase tracking-widest mb-2">Enfoque a medida</p>
+            <div class="bg-orange-50 p-8 pb-6 border-b border-orange-100">
+                <p class="text-orange-600 font-bold text-xs uppercase tracking-widest mb-2">Enfoque a medida</p>
                 <h3 class="text-3xl font-brand font-extrabold text-agency-900">Plan Personalizado</h3>
             </div>
             <div class="p-8 space-y-6">
