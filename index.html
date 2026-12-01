@@ -28,8 +28,8 @@
     <link rel="icon" type="image/jpeg" href="Img/logo.jpg">
     <link rel="apple-touch-icon" href="Img/logo.jpg">
 
-    <!-- Tailwind CSS (versión fija) -->
-    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <!-- Estilos (Tailwind compilado: no depende de ningún CDN) -->
+    <link rel="stylesheet" href="styles.css">
     <!-- Google Fonts: Outfit for Brand/Headings, Inter for Body -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -39,35 +39,6 @@
     <!-- Lucide Icons (versión fija para que no se rompan con actualizaciones) -->
     <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
 
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        brand: ['Outfit', 'sans-serif'],
-                    },
-                    colors: {
-                        wa: '#25D366',
-                        waHover: '#1ebe57',
-                        // Paleta basada en la identidad visual de Learning w' Kil (koala)
-                        agency: {
-                            50: '#faf7f1',  // crema (fondo de los PDF)
-                            100: '#f1ebdf', // arena clara
-                            200: '#ddd3c1', // arena
-                            800: '#3d4a33', // oliva profundo (hover)
-                            900: '#2a3322', // oliva casi negro: títulos y secciones oscuras
-                        },
-                        brand: {
-                            light: '#e4ecd8',
-                            DEFAULT: '#4d7133', // verde del logo
-                            dark: '#3e5c29'
-                        }
-                    }
-                }
-            }
-        }
-    </script>
     <style>
         body {
             background-color: #ffffff;
