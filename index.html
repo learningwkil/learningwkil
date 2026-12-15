@@ -25,7 +25,8 @@
     <meta name="twitter:card" content="summary">
 
     <!-- Favicon -->
-    <link rel="icon" type="image/jpeg" href="Img/logo.jpg">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="alternate icon" type="image/jpeg" href="Img/logo.jpg">
     <link rel="apple-touch-icon" href="Img/logo.jpg">
 
     <!-- Estilos (Tailwind compilado: no depende de ningún CDN) -->
@@ -37,7 +38,7 @@
         href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap"
         rel="stylesheet">
     <!-- Lucide Icons (versión fija para que no se rompan con actualizaciones) -->
-    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+    <script src="icons.js"></script>
 
     <style>
         body {
@@ -123,8 +124,8 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20">
                 <a href="#" class="flex items-center gap-3 group" aria-label="Learning w' Kil - Ir al inicio">
-                    <img src="Img/logo.jpg" alt="" width="40" height="40"
-                        class="w-10 h-10 rounded-full object-cover border-2 border-brand/20 group-hover:scale-110 transition-transform">
+                    <svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"
+                        class="w-10 h-10 group-hover:scale-110 transition-transform"><rect width="48" height="48" rx="14" fill="#0c180a"/><rect x="13" y="12" width="6.5" height="24" rx="1" fill="#86b25b"/><path d="M21.5 23.2 31.6 12h7.6L29.1 23.2Z" fill="#86b25b"/><path d="M21.5 24.8h7.6L39.2 36h-7.6Z" fill="#86b25b"/></svg>
                     <span class="font-brand font-bold text-xl text-agency-900 tracking-tight">Learning w' Kil</span>
                 </a>
 
