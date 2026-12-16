@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /plantillas/
+Disallow: /_herramientas/
 
 Sitemap: https://learningwkil.com/sitemap.xml

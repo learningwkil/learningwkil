@@ -74,22 +74,129 @@
 
     <section class="section bg-cream">
       <div class="wrap">
-        <!--
-          ARTÍCULOS: copia un bloque <a class="post-card"> por cada artículo, el más nuevo arriba.
-          Cada artículo vive en su carpeta: blog/nombre-del-articulo/index.html (copia de plantillas/articulo.html).
-          Recuerda agregarlo también a sitemap.xml.
-        -->
-        <div class="posts">
-          <p class="posts-empty rise">Muy pronto, los primeros artículos. Mientras tanto, <a href="https://wa.me/573194884943?text=Hola%20Kil%2C%20vi%20tu%20blog%20y%20quiero%20agendar%20mi%20primera%20clase%20gratis." target="_blank" rel="noopener">escríbeme</a> y cuéntame qué tema te gustaría leer.</p>
-          <!--
-          <a class="post-card rise" href="nombre-del-articulo/">
-            <p class="post-meta"><span class="post-tag">Gramática</span> · 4 min de lectura</p>
-            <h2>Título del artículo</h2>
-            <p>Una o dos frases que cuentan de qué se trata.</p>
+        <!-- POSTS:INICIO (generado por _herramientas/blog/generar.mjs: no lo edites a mano) -->
+        <nav class="post-chips" aria-label="Categorías del blog">
+          <a href="#errores">Errores comunes</a>
+          <a href="#tech">Tech English</a>
+          <a href="#cultura">Cultura pop y motivación</a>
+          <a href="#papas">Para papás</a>
+          <a href="#metodo">Método y estudio</a>
+        </nav>
+
+        <section class="post-group" aria-labelledby="h-destacados">
+          <div class="post-group-head">
+            <h2 id="h-destacados">Empieza por aquí</h2>
+            <p>Los artículos que más les recomiendo a mis alumnos.</p>
+          </div>
+          <div class="posts">
+          <a class="post-card rise" href="/blog/10-errores-hispanohablantes/">
+            <p class="post-meta"><span class="post-tag">Errores comunes</span> · 4 min de lectura</p>
+            <h3>10 errores que cometemos los hispanohablantes en inglés</h3>
+            <p>Los 10 errores más comunes de los hispanohablantes en inglés, por qué pasan y cómo corregirlos con ejemplos claros. Con mini test al final.</p>
             <span class="post-more">Leer <i data-lucide="arrow-right"></i></span>
           </a>
-          -->
-        </div>
+          <a class="post-card rise" href="/blog/cual-es-mi-nivel-de-ingles/">
+            <p class="post-meta"><span class="post-tag">Método y estudio</span> · 3 min de lectura</p>
+            <h3>¿Cuál es mi nivel de inglés? A1, A2, B1, B2 y C1 explicados simple</h3>
+            <p>Qué significa cada nivel de inglés (A1 a C1) con ejemplos de lo que puedes hacer en cada uno, y un test de nivel gratis para saber dónde estás.</p>
+            <span class="post-more">Leer <i data-lucide="arrow-right"></i></span>
+          </a>
+          <a class="post-card rise" href="/blog/vocabulario-ingles-para-devs/">
+            <p class="post-meta"><span class="post-tag">Tech English</span> · 4 min de lectura</p>
+            <h3>Vocabulario de inglés para devs: deploy, bug, merge, sprint y más</h3>
+            <p>El vocabulario en inglés que usan los equipos de desarrollo de software, con ejemplos reales: deploy, bug, merge, sprint, stand-up, PR, rollback y más.</p>
+            <span class="post-more">Leer <i data-lucide="arrow-right"></i></span>
+          </a>
+          <a class="post-card rise" href="/blog/anos-estudiando-y-no-hablo/">
+            <p class="post-meta"><span class="post-tag">Cultura pop y motivación</span> · 3 min de lectura</p>
+            <h3>Por qué llevas años estudiando inglés y todavía no hablas</h3>
+            <p>Si entiendes inglés pero te bloqueas al hablar, no es falta de talento. Las 5 razones más comunes y qué hacer para empezar a hablar de verdad.</p>
+            <span class="post-more">Leer <i data-lucide="arrow-right"></i></span>
+          </a>
+          <a class="post-card rise" href="/blog/a-que-edad-empezar-ingles/">
+            <p class="post-meta"><span class="post-tag">Para papás</span> · 3 min de lectura</p>
+            <h3>¿A qué edad empezar inglés con mi hijo?</h3>
+            <p>¿Cuándo es buen momento para que tu hijo empiece inglés? Qué esperar en cada edad, cómo saber si está listo y cómo apoyarlo desde casa sin presión.</p>
+            <span class="post-more">Leer <i data-lucide="arrow-right"></i></span>
+          </a>
+          </div>
+        </section>
+
+        <section class="post-group" id="errores" aria-labelledby="h-errores">
+          <div class="post-group-head">
+            <h2 id="h-errores">Errores comunes</h2>
+            <p>Lo que más nos cuesta a los hispanohablantes, explicado sin enredos.</p>
+          </div>
+          <div class="posts">
+          <a class="post-card rise" href="/blog/10-errores-hispanohablantes/">
+            <p class="post-meta"><span class="post-tag">Errores comunes</span> · 4 min de lectura</p>
+            <h3>10 errores que cometemos los hispanohablantes en inglés</h3>
+            <p>Los 10 errores más comunes de los hispanohablantes en inglés, por qué pasan y cómo corregirlos con ejemplos claros. Con mini test al final.</p>
+            <span class="post-more">Leer <i data-lucide="arrow-right"></i></span>
+          </a>
+          </div>
+        </section>
+
+        <section class="post-group" id="tech" aria-labelledby="h-tech">
+          <div class="post-group-head">
+            <h2 id="h-tech">Tech English</h2>
+            <p>El inglés que se usa en equipos de tecnología.</p>
+          </div>
+          <div class="posts">
+          <a class="post-card rise" href="/blog/vocabulario-ingles-para-devs/">
+            <p class="post-meta"><span class="post-tag">Tech English</span> · 4 min de lectura</p>
+            <h3>Vocabulario de inglés para devs: deploy, bug, merge, sprint y más</h3>
+            <p>El vocabulario en inglés que usan los equipos de desarrollo de software, con ejemplos reales: deploy, bug, merge, sprint, stand-up, PR, rollback y más.</p>
+            <span class="post-more">Leer <i data-lucide="arrow-right"></i></span>
+          </a>
+          </div>
+        </section>
+
+        <section class="post-group" id="cultura" aria-labelledby="h-cultura">
+          <div class="post-group-head">
+            <h2 id="h-cultura">Cultura pop y motivación</h2>
+            <p>Series, redes y ganas de seguir.</p>
+          </div>
+          <div class="posts">
+          <a class="post-card rise" href="/blog/anos-estudiando-y-no-hablo/">
+            <p class="post-meta"><span class="post-tag">Cultura pop y motivación</span> · 3 min de lectura</p>
+            <h3>Por qué llevas años estudiando inglés y todavía no hablas</h3>
+            <p>Si entiendes inglés pero te bloqueas al hablar, no es falta de talento. Las 5 razones más comunes y qué hacer para empezar a hablar de verdad.</p>
+            <span class="post-more">Leer <i data-lucide="arrow-right"></i></span>
+          </a>
+          </div>
+        </section>
+
+        <section class="post-group" id="papas" aria-labelledby="h-papas">
+          <div class="post-group-head">
+            <h2 id="h-papas">Para papás</h2>
+            <p>Cómo acompañar el inglés de tus hijos.</p>
+          </div>
+          <div class="posts">
+          <a class="post-card rise" href="/blog/a-que-edad-empezar-ingles/">
+            <p class="post-meta"><span class="post-tag">Para papás</span> · 3 min de lectura</p>
+            <h3>¿A qué edad empezar inglés con mi hijo?</h3>
+            <p>¿Cuándo es buen momento para que tu hijo empiece inglés? Qué esperar en cada edad, cómo saber si está listo y cómo apoyarlo desde casa sin presión.</p>
+            <span class="post-more">Leer <i data-lucide="arrow-right"></i></span>
+          </a>
+          </div>
+        </section>
+
+        <section class="post-group" id="metodo" aria-labelledby="h-metodo">
+          <div class="post-group-head">
+            <h2 id="h-metodo">Método y estudio</h2>
+            <p>Cómo estudiar para avanzar de verdad.</p>
+          </div>
+          <div class="posts">
+          <a class="post-card rise" href="/blog/cual-es-mi-nivel-de-ingles/">
+            <p class="post-meta"><span class="post-tag">Método y estudio</span> · 3 min de lectura</p>
+            <h3>¿Cuál es mi nivel de inglés? A1, A2, B1, B2 y C1 explicados simple</h3>
+            <p>Qué significa cada nivel de inglés (A1 a C1) con ejemplos de lo que puedes hacer en cada uno, y un test de nivel gratis para saber dónde estás.</p>
+            <span class="post-more">Leer <i data-lucide="arrow-right"></i></span>
+          </a>
+          </div>
+        </section>
+        <!-- POSTS:FIN -->
       </div>
     </section>
 

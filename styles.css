@@ -356,3 +356,27 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .post-good { color: var(--leaf); font-weight: 700; }
 .post-tip { border-left: 4px solid var(--lime); background: var(--mint); border-radius: 0 18px 18px 0; padding: 1.1rem 1.4rem; }
 .post-tip .eyebrow { margin-bottom: 0.35rem; }
+
+/* ---------- Blog: categorías, autoevaluación, audio y relacionados ---------- */
+.post-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 2.5rem; }
+.post-chips a { border-radius: 999px; background: var(--white); box-shadow: var(--shadow); padding: 0.45rem 1rem; font-size: 14px; font-weight: 500; color: var(--forest); transition: transform .2s ease; }
+.post-chips a:hover { transform: translateY(-2px); }
+.post-group { scroll-margin-top: 6rem; }
+.post-group + .post-group { margin-top: 3.5rem; }
+.post-group-head { margin-bottom: 1.25rem; }
+.post-group-head h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(2rem, 4vw, 2.75rem); line-height: 1.05; }
+.post-group-head p { margin-top: 0.25rem; color: var(--moss); }
+.post-card h3 { font-family: var(--serif); font-weight: 400; font-size: 1.8rem; line-height: 1.05; }
+.phrases .en { position: relative; padding-right: 2.5rem; }
+.say { position: absolute; right: 0; top: 0.1rem; display: grid; place-items: center; width: 2.1rem; height: 2.1rem; border-radius: 999px; background: var(--mint); color: var(--forest); cursor: pointer; }
+.say svg { width: 1.05rem; height: 1.05rem; }
+.say:hover { background: var(--lime); color: var(--ink); }
+.post-quiz { background: var(--white); border-radius: 18px; box-shadow: var(--shadow); padding: 1rem 1.4rem; }
+.post-quiz summary { cursor: pointer; font-weight: 600; }
+.post-quiz summary::marker { color: var(--leaf); }
+.post-quiz[open] summary { margin-bottom: 0.5rem; }
+.post-quiz p + p { margin-top: 0.35rem; }
+.prose ol { list-style: decimal; padding-left: 1.4rem; }
+.prose ol li + li { margin-top: 0.4rem; }
+.prose strong { font-weight: 600; }
+.related { padding-top: 0; }
