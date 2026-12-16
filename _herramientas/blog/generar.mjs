@@ -97,7 +97,7 @@ const footer = `  <footer class="footer">
           <p class="footer-about">Clases de inglés online 1 a 1 con Kilvin Romero, desde Colombia. Don't forget to smile.</p>
         </div>
         <div>
-          <h4>Programas</h4>
+          <h3>Programas</h3>
           <ul>
             <li><a href="/ingles-para-ninos/">Inglés para niños</a></li>
             <li><a href="/#programas">General English</a></li>
@@ -107,7 +107,7 @@ const footer = `  <footer class="footer">
           </ul>
         </div>
         <div>
-          <h4>Contacto</h4>
+          <h3>Contacto</h3>
           <ul>
             <li><a href="https://wa.me/573194884943" target="_blank" rel="noopener"><i data-lucide="phone"></i> +57 319 488 4943</a></li>
             <li><a href="mailto:learningwkil@gmail.com"><i data-lucide="mail"></i> learningwkil@gmail.com</a></li>
@@ -166,7 +166,8 @@ function card(a, headingTag = "h3") {
 
 function articlePage(a, all) {
   const url = `${SITE}/blog/${a.slug}/`;
-  const title = `${a.title} | Blog de Learning w' Kil`;
+  const base = a.seoTitle ?? a.title;
+  const title = base.length <= 42 ? `${base} | Learning w' Kil` : base;
   const ld = {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
@@ -213,9 +214,10 @@ function articlePage(a, all) {
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap"></noscript>
   <link rel="stylesheet" href="/styles.css">
-  <script src="/icons.js"></script>
+  <script src="/icons.js" defer></script>
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">${JSON.stringify(ld)}</script>
 </head>

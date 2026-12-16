@@ -250,7 +250,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .program-top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
 .tag { display: inline-flex; align-items: center; height: 1.9rem; padding: 0 0.8rem; border-radius: 999px; background: var(--mint); color: var(--forest); font-size: 13px; font-weight: 500; }
 .program h3 { font-family: var(--serif); font-weight: 400; font-size: 2.3rem; line-height: 1.05; margin-top: 1.25rem; }
-.program .sub { font-size: 14px; font-weight: 500; color: var(--leaf); margin-top: 0.25rem; }
+.program .sub { font-size: 14px; font-weight: 500; color: var(--forest); margin-top: 0.25rem; }
 .program > p { margin-top: 0.9rem; color: var(--moss); font-size: 15px; }
 .program h4 { font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; margin-top: 1.5rem; }
 .checks { display: grid; gap: 0.55rem; margin-top: 0.75rem; }
@@ -296,7 +296,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .footer-grid { display: grid; gap: 2.5rem; }
 .footer .brand svg { width: 2.6rem; height: 2.6rem; }
 .footer-about { margin-top: 1rem; max-width: 22rem; color: rgb(255 255 255 / 0.6); font-size: 14px; }
-.footer h4 { font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--lime); }
+.footer h3 { font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--lime); }
 .footer ul { display: grid; gap: 0.6rem; margin-top: 1rem; font-size: 15px; }
 .footer ul a { display: inline-flex; align-items: center; gap: 0.5rem; color: rgb(255 255 255 / 0.82); transition: color .2s ease; }
 .footer ul a:hover { color: var(--lime); }
