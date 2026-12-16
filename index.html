@@ -1,1012 +1,372 @@
 <!DOCTYPE html>
-<html lang="es" class="scroll-smooth">
+<html lang="es">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Clases de inglés online personalizadas | Learning w' Kil</title>
-    <meta name="description"
-        content="Clases de inglés online 1 a 1 desde Colombia con Kilvin Romero (C1 EF SET, Máster en Educación): niños, adultos, plan a tu medida e inglés aeronáutico. Primera clase gratis.">
-    <meta name="author" content="Kilvin Romero">
-    <meta name="theme-color" content="#2a3322">
-    <link rel="canonical" href="https://learningwkil.com/">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clases de inglés online en Colombia, 1 a 1 | Learning w' Kil</title>
+  <meta name="description" content="Clases de inglés online 1 a 1 desde Colombia con Kilvin Romero (C1 EF SET, Máster en Educación): niños, adultos, plan a tu medida e inglés aeronáutico. Primera clase gratis.">
+  <meta name="author" content="Kilvin Romero">
+  <meta name="theme-color" content="#0c180a">
+  <link rel="canonical" href="https://learningwkil.com/">
 
-    <!-- Open Graph: vista previa al compartir en WhatsApp, Facebook, etc. -->
-    <meta property="og:type" content="website">
-    <meta property="og:locale" content="es_CO">
-    <meta property="og:site_name" content="Learning w' Kil">
-    <meta property="og:title" content="Deja de estudiar inglés. Empieza a usarlo. | Learning w' Kil">
-    <meta property="og:description"
-        content="Clases de inglés online personalizadas: niños, adultos, plan a tu medida e inglés aeronáutico. Tu primera clase es gratis.">
-    <meta property="og:url" content="https://learningwkil.com/">
-    <meta property="og:image" content="https://learningwkil.com/Img/logo.jpg">
-    <meta property="og:image:width" content="1024">
-    <meta property="og:image:height" content="1024">
-    <meta name="twitter:card" content="summary">
+  <!-- Vista previa al compartir en WhatsApp, Facebook, etc. -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:site_name" content="Learning w' Kil">
+  <meta property="og:title" content="Deja de estudiar inglés. Empieza a usarlo. | Learning w' Kil">
+  <meta property="og:description" content="Clases de inglés online 1 a 1 desde Colombia con Kilvin Romero (C1 EF SET, Máster en Educación): niños, adultos, plan a tu medida e inglés aeronáutico. Primera clase gratis.">
+  <meta property="og:url" content="https://learningwkil.com/">
+  <meta property="og:image" content="https://learningwkil.com/Img/logo.jpg">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="1024">
+  <meta name="twitter:card" content="summary">
 
-    <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="alternate icon" type="image/jpeg" href="Img/logo.jpg">
-    <link rel="apple-touch-icon" href="Img/logo.jpg">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="alternate icon" type="image/jpeg" href="Img/logo.jpg">
+  <link rel="apple-touch-icon" href="Img/logo.jpg">
 
-    <!-- Estilos (Tailwind compilado: no depende de ningún CDN) -->
-    <link rel="stylesheet" href="styles.css">
-    <!-- Google Fonts: Outfit for Brand/Headings, Inter for Body -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap"
-        rel="stylesheet">
-    <!-- Lucide Icons (versión fija para que no se rompan con actualizaciones) -->
-    <script src="icons.js"></script>
-
-    <style>
-        body {
-            background-color: #ffffff;
-            color: #1e293b;
-        }
-
-        .glass-nav {
-            background: rgba(255, 255, 255, 0.95);
-            backdrop-filter: blur(12px);
-            border-bottom: 1px solid rgba(42, 51, 34, 0.08);
-        }
-
-        /* Modal Animations */
-        .modal-enter {
-            animation: modalFadeIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-        }
-
-        @keyframes modalFadeIn {
-            from {
-                opacity: 0;
-                transform: scale(0.95) translateY(15px);
-            }
-
-            to {
-                opacity: 1;
-                transform: scale(1) translateY(0);
-            }
-        }
-
-        /* Custom Scrollbar */
-        ::-webkit-scrollbar {
-            width: 8px;
-        }
-
-        ::-webkit-scrollbar-track {
-            background: #f8fafc;
-        }
-
-        ::-webkit-scrollbar-thumb {
-            background: #cbd5e1;
-            border-radius: 10px;
-        }
-
-        ::-webkit-scrollbar-thumb:hover {
-            background: #94a3b8;
-        }
-
-        /* Gradientes para dar vida */
-        .bg-gradient-hero {
-            background: linear-gradient(135deg, #faf7f1 0%, #efe7d8 100%);
-        }
-
-        .faq summary {
-            list-style: none;
-        }
-
-        .faq summary::-webkit-details-marker {
-            display: none;
-        }
-
-        .bg-gradient-cta {
-            background: linear-gradient(135deg, #2a3322 0%, #3e5c29 100%);
-        }
-    </style>
+  <!-- Letras del Study Hub: Instrument Serif (títulos) y Geist (texto) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Íconos (guardados en el sitio) -->
+  <script src="icons.js"></script>
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿La primera clase es gratis?","acceptedAnswer":{"@type":"Answer","text":"Sí. Es una clase de 50 minutos en la que te cuento cómo trabajo y hacemos una prueba para saber tu nivel. No tienes que seguir si no quieres."}},{"@type":"Question","name":"¿Cuánto cuestan las clases?","acceptedAnswer":{"@type":"Answer","text":"El valor depende del programa y de cuántas clases tomes a la semana. Escríbeme por WhatsApp, cuéntame tu objetivo y te recomiendo el plan que mejor se adapta a ti."}},{"@type":"Question","name":"¿Cuánto dura cada clase y cuántas son a la semana?","acceptedAnswer":{"@type":"Answer","text":"Cada clase dura 1 hora, en vivo por Zoom. Normalmente recomiendo entre 2 y 3 clases por semana, según el programa y tus metas."}},{"@type":"Question","name":"¿Qué horarios manejas?","acceptedAnswer":{"@type":"Answer","text":"El horario lo acordamos juntos, según tu disponibilidad. Lo mismo para cancelar o reprogramar una clase: se coordina directamente conmigo."}},{"@type":"Question","name":"¿Cómo puedo pagar?","acceptedAnswer":{"@type":"Answer","text":"Puedes pagar por Nequi, transferencia Bancolombia o PayPal."}},{"@type":"Question","name":"¿Puedo tomar clases si vivo fuera de Colombia?","acceptedAnswer":{"@type":"Answer","text":"¡Claro! Las clases son 100% online, así que puedes estudiar desde cualquier país. Ajustamos el horario a tu zona y puedes pagar por PayPal."}},{"@type":"Question","name":"¿Qué necesito para empezar?","acceptedAnswer":{"@type":"Answer","text":"Solo un computador o celular con internet, Zoom y ganas de hablar. Tus apuntes, vocabulario y progreso quedan organizados en un espacio de Notion que preparo para ti."}}]}</script>
 </head>
 
-<body class="antialiased selection:bg-brand selection:text-white pb-24 md:pb-0">
+<body>
 
-    <!-- FLOATING WHATSAPP BUTTON -->
-    <a href="https://wa.me/573194884943?text=Hola%20Kil,%20quiero%20agendar%20mi%20clase.%20" target="_blank" rel="noopener"
-        aria-label="Escríbeme por WhatsApp para agendar tu clase"
-        class="fixed bottom-6 right-6 z-50 bg-wa hover:bg-waHover text-white p-4 rounded-full shadow-[0_8px_30px_rgba(37,211,102,0.35)] hover:scale-105 transition-all duration-300 group flex items-center justify-center">
-        <i data-lucide="message-circle" class="w-7 h-7 fill-current"></i>
-        <span
-            class="absolute right-full mr-4 bg-agency-900 text-white text-sm font-medium py-2 px-4 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none shadow-md">
-            Agenda tu clase
-        </span>
-    </a>
+  <a href="https://wa.me/573194884943?text=Hola%20Kil%2C%20quiero%20agendar%20mi%20clase." target="_blank" rel="noopener" class="wa-float" aria-label="Escríbeme por WhatsApp"><i data-lucide="message-circle"></i></a>
 
-    <!-- NAVBAR -->
-    <nav class="fixed w-full z-40 top-0 transition-all duration-300 glass-nav">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-20">
-                <a href="#" class="flex items-center gap-3 group" aria-label="Learning w' Kil - Ir al inicio">
-                    <svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"
-                        class="w-10 h-10 group-hover:scale-110 transition-transform"><rect width="48" height="48" rx="14" fill="#0c180a"/><rect x="13" y="12" width="6.5" height="24" rx="1" fill="#86b25b"/><path d="M21.5 23.2 31.6 12h7.6L29.1 23.2Z" fill="#86b25b"/><path d="M21.5 24.8h7.6L39.2 36h-7.6Z" fill="#86b25b"/></svg>
-                    <span class="font-brand font-bold text-xl text-agency-900 tracking-tight">Learning w' Kil</span>
-                </a>
-
-                <!-- Menú escritorio -->
-                <div class="hidden lg:flex items-center gap-6 whitespace-nowrap">
-                    <a href="#sobre-mi" class="text-sm font-semibold text-slate-600 hover:text-brand transition-colors">Sobre mí</a>
-                    <a href="#como-funciona" class="text-sm font-semibold text-slate-600 hover:text-brand transition-colors">Cómo funciona</a>
-                    <a href="#planes" class="text-sm font-semibold text-slate-600 hover:text-brand transition-colors">Programas</a>
-                    <a href="#faq" class="text-sm font-semibold text-slate-600 hover:text-brand transition-colors">Preguntas</a>
-                    <a href="https://hub.learningwkil.com/login" class="flex items-center gap-2 text-sm font-semibold text-agency-900 hover:text-brand transition-colors">
-                        <i data-lucide="log-in" class="w-5 h-5"></i> Alumnos
-                    </a>
-                    <a href="https://wa.me/573194884943?text=Hola%20Kil,%20quiero%20agendar%20mi%20primera%20clase%20gratis."
-                        target="_blank" rel="noopener"
-                        class="bg-agency-900 hover:bg-agency-800 text-white text-sm px-5 py-2.5 rounded-xl font-semibold transition-colors">
-                        Clase gratis
-                    </a>
-                </div>
-
-                <!-- Botón menú móvil -->
-                <button id="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu"
-                    class="lg:hidden w-11 h-11 flex items-center justify-center rounded-xl text-agency-900 hover:bg-agency-50">
-                    <i data-lucide="menu" class="w-6 h-6"></i>
-                </button>
-            </div>
-        </div>
-
-        <!-- Menú móvil -->
-        <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-100 bg-white">
-            <div class="px-4 py-4 flex flex-col gap-1">
-                <a href="#sobre-mi" class="py-3 px-2 rounded-lg font-semibold text-slate-700 hover:bg-agency-50">Sobre mí</a>
-                <a href="#como-funciona" class="py-3 px-2 rounded-lg font-semibold text-slate-700 hover:bg-agency-50">Cómo funciona</a>
-                <a href="#planes" class="py-3 px-2 rounded-lg font-semibold text-slate-700 hover:bg-agency-50">Programas</a>
-                <a href="#faq" class="py-3 px-2 rounded-lg font-semibold text-slate-700 hover:bg-agency-50">Preguntas frecuentes</a>
-                <a href="https://hub.learningwkil.com/login" class="py-3 px-2 rounded-lg font-semibold text-agency-900 hover:bg-agency-50">🔑 Acceso alumnos (Study Hub)</a>
-            </div>
-        </div>
-    </nav>
-
-    <!-- HERO SECTION (Con más vida) -->
-    <section class="relative pt-36 pb-20 lg:pt-48 lg:pb-32 overflow-hidden bg-gradient-hero">
-        <!-- Elementos decorativos de fondo -->
-        <div
-            class="absolute top-0 right-0 -translate-y-12 translate-x-1/3 w-96 h-96 bg-brand-light rounded-full blur-3xl opacity-60">
-        </div>
-        <div
-            class="absolute bottom-0 left-0 translate-y-1/3 -translate-x-1/3 w-96 h-96 bg-teal-200 rounded-full blur-3xl opacity-60">
-        </div>
-
-        <div
-            class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-center gap-12 lg:gap-20 relative z-10">
-
-            <div class="flex-1 text-center lg:text-left">
-                <div
-                    class="inline-flex items-center gap-2 bg-white border border-teal-100 text-teal-700 px-4 py-2 rounded-full text-xs font-bold mb-8 shadow-sm tracking-wide uppercase">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand"></i>
-                    Enfoque comunicativo y práctico
-                </div>
-
-                <h1
-                    class="text-4xl md:text-5xl lg:text-[4rem] font-brand font-extrabold text-agency-900 leading-[1.1] mb-6 tracking-tight">
-                    Deja de estudiar inglés.<br>
-                    <span class="text-brand">Empieza a usarlo</span><br>
-                    en la vida real.
-                </h1>
-
-                <p class="text-lg text-slate-700 mb-10 max-w-xl mx-auto lg:mx-0 leading-relaxed font-medium">
-                    Clases 1 a 1 por Zoom para niños, jóvenes y adultos. Hablas desde la primera clase y practicas entre clases en tu Study Hub.
-                </p>
-
-                <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-                    <a href="https://wa.me/573194884943?text=Hola%20Kil,%20quiero%20agendar%20mi%20primera%20clase%20gratis."
-                        target="_blank" rel="noopener"
-                        class="w-full sm:w-auto bg-agency-900 hover:bg-agency-800 text-white text-lg px-8 py-4 rounded-xl font-medium shadow-xl shadow-agency-900/20 transition-all hover:-translate-y-1 flex items-center justify-center gap-3">
-                        Agenda tu primera clase gratis <i data-lucide="arrow-right" class="w-5 h-5"></i>
-                    </a>
-                    <a href="#como-funciona"
-                        class="w-full sm:w-auto bg-white hover:bg-agency-50 text-agency-900 text-lg px-8 py-4 rounded-xl font-medium border border-agency-100 transition-colors flex items-center justify-center gap-2">
-                        Cómo funciona
-                    </a>
-                </div>
-                <p class="mt-4 text-sm text-slate-500 font-medium text-center lg:text-left">
-                    50 minutos · Incluye prueba de diagnóstico · Sin compromiso
-                </p>
-            </div>
-
-            <div class="flex-1 w-full max-w-lg lg:max-w-none relative mt-12 lg:mt-0">
-                <div class="bg-white p-2 rounded-[2rem] shadow-2xl shadow-agency-900/10 border border-white">
-                    <div
-                        class="bg-agency-50 rounded-[1.5rem] flex flex-col items-center justify-center relative border border-agency-100 px-6 py-10 sm:px-10">
-                        <img src="Img/logo.jpg" alt="Kilvin Romero, profesor de inglés de Learning w' Kil"
-                            width="256" height="256" fetchpriority="high"
-                            class="w-52 h-52 sm:w-60 sm:h-60 xl:w-64 xl:h-64 object-cover rounded-full mb-6 shadow-xl border-4 border-white transform hover:scale-105 transition-transform duration-500">
-                        <p class="font-brand font-bold text-xl text-agency-900 mb-6 text-center">"Don't forget to smile"
-                        </p>
-                        <div class="flex flex-wrap justify-center gap-2.5 w-full max-w-md">
-                            <div
-                                class="bg-white px-4 py-2.5 rounded-xl shadow-sm text-sm font-bold text-agency-900 flex items-center gap-2 whitespace-nowrap">
-                                <i data-lucide="users" class="w-4 h-4 text-teal-600"></i> +60 estudiantes
-                            </div>
-                            <div
-                                class="bg-white px-4 py-2.5 rounded-xl shadow-sm text-sm font-bold text-agency-900 flex items-center gap-2 whitespace-nowrap">
-                                <i data-lucide="award" class="w-4 h-4 text-brand"></i> +4 años de experiencia
-                            </div>
-                            <div
-                                class="bg-white px-4 py-2.5 rounded-xl shadow-sm text-sm font-bold text-agency-900 flex items-center gap-2 whitespace-nowrap">
-                                <i data-lucide="badge-check" class="w-4 h-4 text-orange-600"></i> Inglés C1 (EF SET)
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- RESULTS SECTION (Colorida pero profesional) -->
-    <section class="py-24 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-16">
-                <h2 class="text-brand font-bold tracking-widest uppercase text-sm mb-3">Lo que vas a lograr
-                </h2>
-                <h3 class="text-3xl md:text-4xl font-brand font-extrabold text-agency-900">Hablar, entender y escribir en inglés en situaciones reales.</h3>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-                <!-- Result 1 -->
-                <div
-                    class="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition-shadow group">
-                    <div
-                        class="w-14 h-14 bg-emerald-100 rounded-2xl flex items-center justify-center mb-6 text-emerald-600 group-hover:scale-110 transition-transform">
-                        <i data-lucide="message-square" class="w-7 h-7"></i>
-                    </div>
-                    <h4 class="font-bold text-agency-900 text-lg mb-3">Seguridad al hablar</h4>
-                    <p class="text-slate-600 text-sm leading-relaxed">
-                        Hablas en cada clase, te equivocas sin presión y te corrijo en el momento.
-                    </p>
-                </div>
-                <!-- Result 2 -->
-                <div
-                    class="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition-shadow group">
-                    <div
-                        class="w-14 h-14 bg-teal-100 rounded-2xl flex items-center justify-center mb-6 text-teal-600 group-hover:scale-110 transition-transform">
-                        <i data-lucide="headphones" class="w-7 h-7"></i>
-                    </div>
-                    <h4 class="font-bold text-agency-900 text-lg mb-3">Comprensión auditiva</h4>
-                    <p class="text-slate-600 text-sm leading-relaxed">
-                        Escuchas conversaciones, videos y audios de tu nivel hasta entenderlos sin traducir palabra por palabra.
-                    </p>
-                </div>
-                <!-- Result 3 -->
-                <div
-                    class="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition-shadow group">
-                    <div
-                        class="w-14 h-14 bg-orange-100 rounded-2xl flex items-center justify-center mb-6 text-orange-600 group-hover:scale-110 transition-transform">
-                        <i data-lucide="briefcase" class="w-7 h-7"></i>
-                    </div>
-                    <h4 class="font-bold text-agency-900 text-lg mb-3">Inglés para tu trabajo o estudio</h4>
-                    <p class="text-slate-600 text-sm leading-relaxed">
-                        Correos, presentaciones, entrevistas o clases: practicas lo que vas a necesitar.
-                    </p>
-                </div>
-                <!-- Result 4 -->
-                <div
-                    class="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition-shadow group">
-                    <div
-                        class="w-14 h-14 bg-amber-100 rounded-2xl flex items-center justify-center mb-6 text-amber-600 group-hover:scale-110 transition-transform">
-                        <i data-lucide="mic" class="w-7 h-7"></i>
-                    </div>
-                    <h4 class="font-bold text-agency-900 text-lg mb-3">Pronunciación</h4>
-                    <p class="text-slate-600 text-sm leading-relaxed">
-                        Trabajamos los sonidos que más cuestan en español para que te entiendan con facilidad.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ABOUT ME -->
-    <section id="sobre-mi" class="scroll-mt-20 py-24 bg-agency-50 border-y border-teal-100/50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-
-                <div class="space-y-6">
-                    <h2 class="text-3xl md:text-4xl font-brand font-extrabold text-agency-900 mb-6">
-                        Sobre mí
-                    </h2>
-                    <p class="text-lg text-slate-700 leading-relaxed">
-                        Soy <strong class="text-agency-900">Kilvin Romero</strong>, profesor de inglés y creador de Learning w' Kil. Doy clases online 1 a 1 desde Colombia.
-                    </p>
-                    <p class="text-lg text-slate-700 leading-relaxed">
-                        Cuento con un <strong>nivel de inglés C1 certificado por EF SET</strong> y un Máster en Educación. En mis clases se aprende hablando: poca teoría, mucha práctica y correcciones en el momento.
-                    </p>
-                    <p class="text-lg text-slate-700 leading-relaxed">
-                        En más de cuatro años he acompañado a <strong>más de 60 estudiantes particulares</strong>
-                        (niños, jóvenes, adultos y personal aeronáutico) a comunicarse con seguridad en inglés.
-                    </p>
-
-                    <div class="mt-8 pt-8 border-t border-slate-200">
-                        <h4 class="font-bold text-agency-900 mb-5 text-lg">Formación</h4>
-                        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm text-slate-700 font-medium">
-                            <li class="flex items-center gap-3">
-                                <div class="p-2 bg-brand-light rounded-lg"><i data-lucide="graduation-cap"
-                                        class="w-4 h-4 text-brand"></i></div> Máster en Educación
-                            </li>
-                            <li class="flex items-center gap-3">
-                                <div class="p-2 bg-teal-100 rounded-lg"><i data-lucide="brain"
-                                        class="w-4 h-4 text-teal-600"></i></div> Diplomado en Neurotecnología Educativa
-                            </li>
-                            <li class="flex items-center gap-3">
-                                <div class="p-2 bg-orange-100 rounded-lg"><i data-lucide="focus"
-                                        class="w-4 h-4 text-orange-600"></i></div> Diplomado en educación de estudiantes con TDAH
-                            </li>
-                            <li class="flex items-center gap-3">
-                                <div class="p-2 bg-amber-100 rounded-lg"><i data-lucide="users"
-                                        class="w-4 h-4 text-amber-600"></i></div> Diplomado en educación de estudiantes con autismo
-                            </li>
-                            <li class="flex items-center gap-3 sm:col-span-2">
-                                <div class="p-2 bg-emerald-100 rounded-lg"><i data-lucide="book-open"
-                                        class="w-4 h-4 text-emerald-600"></i></div> Capacitación docente niveles I, II y III
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="relative mt-12 lg:mt-0">
-                    <div
-                        class="bg-white rounded-[2rem] shadow-xl shadow-agency-900/5 flex flex-col items-center justify-center relative overflow-hidden border border-slate-100 p-8 lg:aspect-square">
-                        <div
-                            class="w-64 h-64 lg:w-80 lg:h-80 mb-6 rounded-full overflow-hidden border-4 border-agency-50 shadow-inner">
-                            <img src="Img/img2.jpeg" alt="Kilvin Romero sonriendo" width="678" height="904"
-                                loading="lazy" decoding="async" class="w-full h-full object-cover">
-                        </div>
-                        <p class="font-brand font-bold text-xl lg:text-2xl text-agency-900 text-center px-4 lg:px-8">
-                            "Disfruta cada clase
-                            mientras sonríes y alcanzas tu meta."</p>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- METHODOLOGY -->
-    <section class="py-24 bg-agency-900 text-white relative overflow-hidden">
-        <div class="absolute inset-0 opacity-10"
-            style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 32px 32px;">
-        </div>
-
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="text-center max-w-3xl mx-auto mb-16">
-                <h2 class="text-brand font-bold tracking-widest uppercase text-sm mb-3">Metodología</h2>
-                <h3 class="text-3xl md:text-4xl font-brand font-extrabold">Así son mis clases</h3>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <!-- Block 1 -->
-                <div
-                    class="bg-white/5 backdrop-blur-sm p-8 rounded-2xl border border-white/10 hover:bg-white/10 transition-colors">
-                    <div class="flex items-center gap-4 mb-4">
-                        <div class="bg-brand/20 p-3 rounded-xl"><i data-lucide="monitor-play"
-                                class="w-6 h-6 text-brand"></i></div>
-                        <h4 class="text-xl font-bold">Zoom + Notion</h4>
-                    </div>
-                    <p class="text-agency-100 text-sm leading-relaxed">
-                        Clases en vivo por Zoom. Tus notas, vocabulario, correcciones y progreso quedan guardados en tu propio espacio de Notion.
-                    </p>
-                </div>
-                <!-- Block 2 -->
-                <div
-                    class="bg-white/5 backdrop-blur-sm p-8 rounded-2xl border border-white/10 hover:bg-white/10 transition-colors">
-                    <div class="flex items-center gap-4 mb-4">
-                        <div class="bg-teal-500/20 p-3 rounded-xl"><i data-lucide="user-check"
-                                class="w-6 h-6 text-teal-400"></i></div>
-                        <h4 class="text-xl font-bold">A tu ritmo</h4>
-                    </div>
-                    <p class="text-agency-100 text-sm leading-relaxed">
-                        Cada clase se prepara según tu nivel, tus metas y lo que te costó la semana anterior.
-                    </p>
-                </div>
-                <!-- Block 3 -->
-                <div
-                    class="bg-white/5 backdrop-blur-sm p-8 rounded-2xl border border-white/10 hover:bg-white/10 transition-colors">
-                    <div class="flex items-center gap-4 mb-4">
-                        <div class="bg-orange-500/20 p-3 rounded-xl"><i data-lucide="target"
-                                class="w-6 h-6 text-orange-400"></i></div>
-                        <h4 class="text-xl font-bold">Con un objetivo claro</h4>
-                    </div>
-                    <p class="text-agency-100 text-sm leading-relaxed">
-                        Si necesitas inglés para la universidad, un examen, un viaje o tu trabajo, las clases se enfocan en eso.
-                    </p>
-                </div>
-                <!-- Block 4 -->
-                <div
-                    class="bg-white/5 backdrop-blur-sm p-8 rounded-2xl border border-white/10 hover:bg-white/10 transition-colors">
-                    <div class="flex items-center gap-4 mb-4">
-                        <div class="bg-amber-500/20 p-3 rounded-xl"><i data-lucide="mic"
-                                class="w-6 h-6 text-amber-400"></i></div>
-                        <h4 class="text-xl font-bold">1 hora, 80% hablando</h4>
-                    </div>
-                    <p class="text-agency-100 text-sm leading-relaxed">
-                        Cada clase dura una hora y la mayor parte del tiempo eres tú quien habla. Corrijo sobre la
-                        marcha y cada semana tienes ejercicios y pequeñas evaluaciones para medir tu avance.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- HOW IT WORKS -->
-    <section id="como-funciona" class="scroll-mt-20 py-24 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-16">
-                <img src="Img/koala.svg" alt="" width="96" height="96" loading="lazy" class="w-20 h-20 mx-auto mb-4">
-                <h2 class="text-brand font-bold tracking-widest uppercase text-sm mb-3">Cómo funciona</h2>
-                <h3 class="text-3xl md:text-4xl font-brand font-extrabold text-agency-900">Cómo empezar</h3>
-            </div>
-
-            <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                <li class="relative bg-agency-50 p-8 rounded-2xl border border-teal-100/60">
-                    <span class="absolute -top-4 left-8 w-9 h-9 rounded-full bg-brand text-white font-brand font-bold flex items-center justify-center shadow-md">1</span>
-                    <i data-lucide="gift" class="w-7 h-7 text-brand mb-4 mt-2"></i>
-                    <h4 class="font-bold text-agency-900 text-lg mb-2">Clase gratis</h4>
-                    <p class="text-slate-600 text-sm leading-relaxed">50 minutos para conocernos: te cuento cómo trabajo y hacemos una prueba para saber tu nivel.</p>
-                </li>
-                <li class="relative bg-agency-50 p-8 rounded-2xl border border-teal-100/60">
-                    <span class="absolute -top-4 left-8 w-9 h-9 rounded-full bg-brand text-white font-brand font-bold flex items-center justify-center shadow-md">2</span>
-                    <i data-lucide="map" class="w-7 h-7 text-teal-600 mb-4 mt-2"></i>
-                    <h4 class="font-bold text-agency-900 text-lg mb-2">Tu plan a medida</h4>
-                    <p class="text-slate-600 text-sm leading-relaxed">Definimos tus objetivos (un examen, tu trabajo,
-                        un viaje o tu día a día) y armamos el plan de estudio, la frecuencia y el horario contigo.</p>
-                </li>
-                <li class="relative bg-agency-50 p-8 rounded-2xl border border-teal-100/60">
-                    <span class="absolute -top-4 left-8 w-9 h-9 rounded-full bg-brand text-white font-brand font-bold flex items-center justify-center shadow-md">3</span>
-                    <i data-lucide="repeat" class="w-7 h-7 text-orange-600 mb-4 mt-2"></i>
-                    <h4 class="font-bold text-agency-900 text-lg mb-2">Práctica semanal</h4>
-                    <p class="text-slate-600 text-sm leading-relaxed">Clases en vivo por Zoom, ejercicios y pequeñas
-                        evaluaciones cada semana. Todo queda organizado en tu espacio de Notion.</p>
-                </li>
-                <li class="relative bg-agency-50 p-8 rounded-2xl border border-teal-100/60">
-                    <span class="absolute -top-4 left-8 w-9 h-9 rounded-full bg-brand text-white font-brand font-bold flex items-center justify-center shadow-md">4</span>
-                    <i data-lucide="trending-up" class="w-7 h-7 text-amber-500 mb-4 mt-2"></i>
-                    <h4 class="font-bold text-agency-900 text-lg mb-2">Seguimiento y logros</h4>
-                    <p class="text-slate-600 text-sm leading-relaxed">Revisamos tu avance con frecuencia y repasamos lo que más te cuesta.</p>
-                </li>
-            </ol>
-
-            <!-- STUDY HUB: plataforma de práctica de los alumnos -->
-            <div class="mt-12 bg-agency-50 p-8 rounded-2xl border border-teal-100/60 text-center">
-                <i data-lucide="smartphone" class="w-7 h-7 text-brand mb-4 mx-auto"></i>
-                <h4 class="font-bold text-agency-900 text-lg mb-2">Entre clases, practicas en tu Study Hub</h4>
-                <p class="text-slate-600 text-sm leading-relaxed max-w-3xl mx-auto mb-6">Cada alumno tiene su acceso a mi plataforma:
-                    unidades de A1 a C1 con conversaciones reales, verbos con audio, ejercicios que se corrigen al instante, juegos y su
-                    progreso siempre a la vista. Empiezas desde tu nivel y se instala en el celular como una app.</p>
-                <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                    <a href="https://hub.learningwkil.com/aprender/A1/hello"
-                        class="w-full sm:w-auto bg-white hover:bg-agency-50 text-agency-900 px-8 py-4 rounded-xl font-medium border border-agency-100 transition-colors flex items-center justify-center gap-2">
-                        Prueba una unidad gratis
-                    </a>
-                    <a href="https://hub.learningwkil.com/login"
-                        class="w-full sm:w-auto bg-agency-900 hover:bg-agency-800 text-white px-8 py-4 rounded-xl font-medium transition-colors flex items-center justify-center gap-2">
-                        <i data-lucide="log-in" class="w-5 h-5"></i> Acceso alumnos
-                    </a>
-                </div>
-            </div>
-
-            <div class="text-center mt-12">
-                <a href="https://wa.me/573194884943?text=Hola%20Kil,%20quiero%20agendar%20mi%20primera%20clase%20gratis."
-                    target="_blank" rel="noopener"
-                    class="inline-flex items-center gap-3 bg-agency-900 hover:bg-agency-800 text-white px-8 py-4 rounded-xl font-semibold shadow-lg shadow-agency-900/20 transition-all hover:-translate-y-1">
-                    Quiero mi clase gratis <i data-lucide="arrow-right" class="w-5 h-5"></i>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- PLANS -->
-    <section id="planes" class="scroll-mt-20 py-24 bg-agency-50 border-y border-teal-100/50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-16">
-                <h2 class="text-brand font-bold tracking-widest uppercase text-sm mb-3">Programas</h2>
-                <h3 class="text-3xl md:text-4xl font-brand font-extrabold text-agency-900">Elige tu programa
-                </h3>
-                <p class="text-slate-500 mt-4 text-lg">Haz clic en cada programa para conocer los detalles.</p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-
-                <div class="bg-white rounded-2xl p-8 border border-slate-200 hover:border-brand/50 hover:shadow-lg transition-all cursor-pointer group flex flex-col justify-between"
-                    data-modal-trigger="modal-kids">
-                    <div>
-                        <div class="flex justify-between items-center mb-6">
-                            <div
-                                class="w-14 h-14 bg-amber-100 rounded-2xl flex items-center justify-center text-amber-600 group-hover:scale-110 transition-transform">
-                                <i data-lucide="puzzle" class="w-7 h-7"></i>
-                            </div>
-                            <span
-                                class="bg-slate-100 text-slate-600 text-xs font-bold px-3 py-1.5 rounded uppercase tracking-wider">6–12
-                                años</span>
-                        </div>
-                        <h4 class="text-2xl font-bold text-agency-900">Kids Starter</h4>
-                        <p class="text-amber-600 font-semibold text-sm mb-3">Inglés para niños</p>
-                        <p class="text-slate-500 mb-6 text-sm font-medium">Clases con juegos, fotos y canciones para que los niños aprendan inglés y les guste.</p>
-                    </div>
-                    <div class="pt-6 border-t border-slate-100 flex justify-between items-center">
-                        <span class="text-agency-900 font-bold text-sm group-hover:text-brand transition-colors">Ver
-                            información</span>
-                        <i data-lucide="arrow-right"
-                            class="w-5 h-5 text-slate-400 group-hover:text-brand group-hover:translate-x-1 transition-all"></i>
-                    </div>
-                </div>
-
-                <div class="bg-white rounded-2xl p-8 border border-slate-200 hover:border-teal-400/50 hover:shadow-lg transition-all cursor-pointer group flex flex-col justify-between"
-                    data-modal-trigger="modal-general">
-                    <div>
-                        <div class="flex justify-between items-center mb-6">
-                            <div
-                                class="w-14 h-14 bg-teal-100 rounded-2xl flex items-center justify-center text-teal-600 group-hover:scale-110 transition-transform">
-                                <i data-lucide="users" class="w-7 h-7"></i>
-                            </div>
-                            <span
-                                class="bg-slate-100 text-slate-600 text-xs font-bold px-3 py-1.5 rounded uppercase tracking-wider">Jóvenes
-                                & Adultos</span>
-                        </div>
-                        <h4 class="text-2xl font-bold text-agency-900">General English</h4>
-                        <p class="text-teal-600 font-semibold text-sm mb-3">Inglés conversacional</p>
-                        <p class="text-slate-500 mb-6 text-sm font-medium">Inglés para la vida diaria: conversar, viajar y entender series, videos y canciones.</p>
-                    </div>
-                    <div class="pt-6 border-t border-slate-100 flex justify-between items-center">
-                        <span class="text-agency-900 font-bold text-sm group-hover:text-teal-600 transition-colors">Ver
-                            información</span>
-                        <i data-lucide="arrow-right"
-                            class="w-5 h-5 text-slate-400 group-hover:text-teal-600 group-hover:translate-x-1 transition-all"></i>
-                    </div>
-                </div>
-
-                <div class="bg-white rounded-2xl p-8 border border-slate-200 hover:border-orange-400/50 hover:shadow-lg transition-all cursor-pointer group flex flex-col justify-between"
-                    data-modal-trigger="modal-personalizado">
-                    <div>
-                        <div class="flex justify-between items-center mb-6">
-                            <div
-                                class="w-14 h-14 bg-orange-100 rounded-2xl flex items-center justify-center text-orange-600 group-hover:scale-110 transition-transform">
-                                <i data-lucide="sliders-horizontal" class="w-7 h-7"></i>
-                            </div>
-                            <span
-                                class="bg-orange-100 text-orange-800 text-xs font-bold px-3 py-1.5 rounded uppercase tracking-wider">A
-                                tu medida</span>
-                        </div>
-                        <h4 class="text-2xl font-bold text-agency-900">Plan Personalizado</h4>
-                        <p class="text-orange-600 font-semibold text-sm mb-3">Clases a tu medida</p>
-                        <p class="text-slate-500 mb-6 text-sm font-medium">Para algo específico: inglés para el trabajo, la universidad, una entrevista o un viaje.</p>
-                    </div>
-                    <div class="pt-6 border-t border-slate-100 flex justify-between items-center">
-                        <span
-                            class="text-agency-900 font-bold text-sm group-hover:text-orange-600 transition-colors">Ver
-                            información</span>
-                        <i data-lucide="arrow-right"
-                            class="w-5 h-5 text-slate-400 group-hover:text-orange-600 group-hover:translate-x-1 transition-all"></i>
-                    </div>
-                </div>
-
-                <div class="bg-white rounded-2xl p-8 border border-slate-200 hover:border-emerald-400/50 hover:shadow-lg transition-all cursor-pointer group flex flex-col justify-between"
-                    data-modal-trigger="modal-aviation">
-                    <div>
-                        <div class="flex justify-between items-center mb-6">
-                            <div
-                                class="w-14 h-14 bg-emerald-100 rounded-2xl flex items-center justify-center text-emerald-600 group-hover:scale-110 transition-transform">
-                                <i data-lucide="plane-takeoff" class="w-7 h-7"></i>
-                            </div>
-                            <span
-                                class="bg-slate-100 text-slate-600 text-xs font-bold px-3 py-1.5 rounded uppercase tracking-wider">Aeronáutica</span>
-                        </div>
-                        <h4 class="text-2xl font-bold text-agency-900">Aviation English</h4>
-                        <p class="text-emerald-600 font-semibold text-sm mb-3">Inglés aeronáutico</p>
-                        <p class="text-slate-500 mb-6 text-sm font-medium">Inglés técnico y de comunicación para tripulantes (TCP) y personal aeronáutico, con simulaciones.</p>
-                    </div>
-                    <div class="pt-6 border-t border-slate-100 flex justify-between items-center">
-                        <span
-                            class="text-agency-900 font-bold text-sm group-hover:text-emerald-600 transition-colors">Ver
-                            información</span>
-                        <i data-lucide="arrow-right"
-                            class="w-5 h-5 text-slate-400 group-hover:text-emerald-600 group-hover:translate-x-1 transition-all"></i>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- FAQ -->
-    <section id="faq" class="scroll-mt-20 py-24 bg-agency-50 border-t border-teal-100/50">
-        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-12">
-                <h2 class="text-brand font-bold tracking-widest uppercase text-sm mb-3">Preguntas frecuentes</h2>
-                <h3 class="text-3xl md:text-4xl font-brand font-extrabold text-agency-900">Lo que más me preguntan</h3>
-            </div>
-
-            <div class="space-y-3">
-                <details class="faq group bg-white rounded-2xl border border-slate-100 shadow-sm" open>
-                    <summary class="flex justify-between items-center gap-4 p-6 cursor-pointer font-bold text-agency-900">
-                        ¿La primera clase es gratis?
-                        <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 shrink-0 transition-transform group-open:rotate-180"></i>
-                    </summary>
-                    <p class="px-6 pb-6 text-slate-600 text-sm leading-relaxed">Sí. Es una clase de 50 minutos en la que te
-                        cuento cómo trabajo y hacemos una prueba para saber tu nivel. No tienes que seguir si no quieres.</p>
-                </details>
-
-                <details class="faq group bg-white rounded-2xl border border-slate-100 shadow-sm">
-                    <summary class="flex justify-between items-center gap-4 p-6 cursor-pointer font-bold text-agency-900">
-                        ¿Cuánto cuestan las clases?
-                        <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 shrink-0 transition-transform group-open:rotate-180"></i>
-                    </summary>
-                    <p class="px-6 pb-6 text-slate-600 text-sm leading-relaxed">El valor depende del programa y de cuántas
-                        clases tomes a la semana. Escríbeme por WhatsApp, cuéntame tu objetivo y te recomiendo el plan que
-                        mejor se adapta a ti.</p>
-                </details>
-
-                <details class="faq group bg-white rounded-2xl border border-slate-100 shadow-sm">
-                    <summary class="flex justify-between items-center gap-4 p-6 cursor-pointer font-bold text-agency-900">
-                        ¿Cuánto dura cada clase y cuántas son a la semana?
-                        <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 shrink-0 transition-transform group-open:rotate-180"></i>
-                    </summary>
-                    <p class="px-6 pb-6 text-slate-600 text-sm leading-relaxed">Cada clase dura 1 hora, en vivo por Zoom.
-                        Normalmente recomiendo entre 2 y 3 clases por semana, según el programa y tus metas.</p>
-                </details>
-
-                <details class="faq group bg-white rounded-2xl border border-slate-100 shadow-sm">
-                    <summary class="flex justify-between items-center gap-4 p-6 cursor-pointer font-bold text-agency-900">
-                        ¿Qué horarios manejas?
-                        <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 shrink-0 transition-transform group-open:rotate-180"></i>
-                    </summary>
-                    <p class="px-6 pb-6 text-slate-600 text-sm leading-relaxed">El horario lo acordamos juntos, según tu
-                        disponibilidad. Lo mismo para cancelar o reprogramar una clase: se coordina directamente
-                        conmigo.</p>
-                </details>
-
-                <details class="faq group bg-white rounded-2xl border border-slate-100 shadow-sm">
-                    <summary class="flex justify-between items-center gap-4 p-6 cursor-pointer font-bold text-agency-900">
-                        ¿Cómo puedo pagar?
-                        <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 shrink-0 transition-transform group-open:rotate-180"></i>
-                    </summary>
-                    <p class="px-6 pb-6 text-slate-600 text-sm leading-relaxed">Puedes pagar por Nequi, transferencia
-                        Bancolombia o PayPal.</p>
-                </details>
-
-                <details class="faq group bg-white rounded-2xl border border-slate-100 shadow-sm">
-                    <summary class="flex justify-between items-center gap-4 p-6 cursor-pointer font-bold text-agency-900">
-                        ¿Puedo tomar clases si vivo fuera de Colombia?
-                        <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 shrink-0 transition-transform group-open:rotate-180"></i>
-                    </summary>
-                    <p class="px-6 pb-6 text-slate-600 text-sm leading-relaxed">¡Claro! Las clases son 100% online, así que
-                        puedes estudiar desde cualquier país. Ajustamos el horario a tu zona y puedes pagar por PayPal.</p>
-                </details>
-
-                <details class="faq group bg-white rounded-2xl border border-slate-100 shadow-sm">
-                    <summary class="flex justify-between items-center gap-4 p-6 cursor-pointer font-bold text-agency-900">
-                        ¿Qué necesito para empezar?
-                        <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 shrink-0 transition-transform group-open:rotate-180"></i>
-                    </summary>
-                    <p class="px-6 pb-6 text-slate-600 text-sm leading-relaxed">Solo un computador o celular con internet,
-                        Zoom y ganas de hablar. Tus apuntes, vocabulario y progreso quedan organizados en un espacio de
-                        Notion que preparo para ti.</p>
-                </details>
-            </div>
-        </div>
-    </section>
-
-    <!-- FINAL CTA -->
-    <section class="py-24 bg-gradient-cta text-center px-4 relative overflow-hidden">
-        <div
-            class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-3xl h-64 bg-brand rounded-full blur-[120px] opacity-20">
-        </div>
-
-        <div class="max-w-2xl mx-auto relative z-10">
-            <h2 class="text-3xl md:text-5xl font-brand font-extrabold text-white mb-6 tracking-tight">Empieza con una clase gratis</h2>
-            <p class="text-lg text-agency-100 mb-10 font-medium">Escríbeme por WhatsApp, cuéntame qué necesitas y agendamos tu primera clase.</p>
-            <a href="https://wa.me/573194884943?text=Hola%20Kil,%20quiero%20agendar%20mi%20primera%20clase%20gratis." target="_blank" rel="noopener"
-                class="inline-flex items-center gap-3 bg-agency-50 hover:bg-white text-agency-900 text-lg px-10 py-4 rounded-xl font-bold shadow-xl shadow-black/20 transition-all hover:-translate-y-1 w-full sm:w-auto justify-center">
-                Reserva tu clase gratis <i data-lucide="arrow-right" class="w-5 h-5"></i>
-            </a>
-            <p class="mt-4 text-sm text-agency-200">50 minutos · Prueba de diagnóstico incluida</p>
-        </div>
-    </section>
-
-    <!-- FOOTER -->
-    <footer class="bg-white py-12 relative z-40">
-        <div
-            class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
-            <div class="flex items-center gap-3">
-                <img src="Img/koala.svg" alt="" width="40" height="40" loading="lazy" class="w-10 h-10">
-                <span class="font-brand font-bold text-agency-900 text-lg">Learning w' Kil</span>
-            </div>
-            <div class="flex flex-wrap justify-center gap-8 text-sm font-bold text-slate-600">
-                <a href="https://wa.me/573194884943" target="_blank" rel="noopener"
-                    class="hover:text-brand transition-colors flex items-center gap-2">
-                    <i data-lucide="phone" class="w-4 h-4 text-brand"></i> +57 3194884943
-                </a>
-                <!-- MAILTO LINK MEJORADO -->
-                <a href="mailto:learningwkil@gmail.com?subject=Quiero%20agendar%20mi%20clase%20de%20ingl%C3%A9s&body=Hola%20Kil,%20estoy%20interesado/a%20en%20tus%20clases%20y%20me%20gustar%C3%ADa%20recibir%20m%C3%A1s%20informaci%C3%B3n."
-                    target="_blank" rel="noopener" class="hover:text-brand transition-colors flex items-center gap-2">
-                    <i data-lucide="mail" class="w-4 h-4 text-teal-500"></i> learningwkil@gmail.com
-                </a>
-                <a href="https://instagram.com/learningw_kil" target="_blank" rel="noopener"
-                    class="hover:text-brand transition-colors flex items-center gap-2">
-                    <i data-lucide="instagram" class="w-4 h-4 text-orange-500"></i> @learningw_kil
-                </a>
-            </div>
-        </div>
-    </footer>
-
-    <!-- MODALS SYSTEM -->
-    <div id="main-modal" role="dialog" aria-modal="true"
-        class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6">
-        <div class="absolute inset-0 bg-agency-900/60 backdrop-blur-sm transition-opacity" id="modal-backdrop"></div>
-        <div class="bg-white w-full max-w-2xl rounded-2xl shadow-2xl z-10 relative flex flex-col max-h-[90vh] overflow-hidden"
-            id="modal-container">
-
-            <button id="modal-close" type="button" aria-label="Cerrar"
-                class="absolute top-4 right-4 w-10 h-10 bg-slate-100 rounded-full flex items-center justify-center text-slate-500 hover:text-agency-900 hover:bg-slate-200 transition-colors z-20">
-                <i data-lucide="x" class="w-5 h-5"></i>
-            </button>
-
-            <div class="overflow-y-auto w-full custom-scrollbar" id="modal-content">
-                <!-- Injected Content -->
-            </div>
-
-            <div class="p-6 border-t border-slate-100 bg-white sticky bottom-0 z-20">
-                <a id="modal-cta" href="#" target="_blank" rel="noopener"
-                    class="bg-agency-900 hover:bg-agency-800 text-white px-6 py-4 rounded-xl font-bold transition-transform hover:-translate-y-1 w-full flex items-center justify-center gap-2 text-lg shadow-lg shadow-agency-900/20">
-                    Reserva tu clase
-                </a>
-            </div>
-        </div>
+  <header class="nav" id="top">
+    <div class="wrap nav-row">
+      <a href="#top" class="brand" aria-label="Learning w' Kil, ir al inicio"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#0c180a"/><rect x="13" y="12" width="6.5" height="24" rx="1" fill="#86b25b"/><path d="M21.5 23.2 31.6 12h7.6L29.1 23.2Z" fill="#86b25b"/><path d="M21.5 24.8h7.6L39.2 36h-7.6Z" fill="#86b25b"/></svg><span>Learning w' Kil</span></a>
+      <nav class="nav-links" aria-label="Menú principal">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#programas">Programas</a>
+        <a href="#preguntas">Preguntas</a>
+        <a href="https://hub.learningwkil.com/login" class="nav-hub"><i data-lucide="log-in"></i> Alumnos</a>
+        <a href="https://wa.me/573194884943?text=Hola%20Kil%2C%20quiero%20agendar%20mi%20primera%20clase%20gratis." target="_blank" rel="noopener" class="btn btn-forest btn-sm">Clase gratis</a>
+      </nav>
+      <button id="menu-toggle" type="button" class="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu"><i data-lucide="menu"></i></button>
     </div>
-
-    <!-- MODAL TEMPLATES -->
-    <div id="templates" class="hidden">
-
-        <!-- KIDS -->
-        <div id="content-kids">
-            <div class="bg-amber-50 p-8 pb-6 border-b border-amber-100">
-                <p class="text-amber-600 font-bold text-xs uppercase tracking-widest mb-2">6 a 12 años</p>
-                <h3 class="text-3xl font-brand font-extrabold text-agency-900">Kids Starter</h3>
-            </div>
-            <div class="p-8 space-y-6">
-                <p class="text-slate-700 text-sm leading-relaxed font-medium">
-                    Clases con juegos y actividades visuales para que tu hijo se mantenga atento y disfrute el inglés.
-                </p>
-                <div class="bg-slate-50 p-6 rounded-xl border border-slate-100">
-                    <h4 class="font-bold text-agency-900 mb-3 text-sm">Este plan es ideal si...</h4>
-                    <ul class="space-y-2 text-slate-600 text-sm font-medium">
-                        <li class="flex items-start gap-2"><i data-lucide="check"
-                                class="w-4 h-4 text-brand shrink-0 mt-0.5"></i> Tu hijo se aburre con la enseñanza
-                            escolar tradicional.</li>
-                        <li class="flex items-start gap-2"><i data-lucide="check"
-                                class="w-4 h-4 text-brand shrink-0 mt-0.5"></i> Quieres que desarrolle el oído y la
-                            pronunciación.</li>
-                        <li class="flex items-start gap-2"><i data-lucide="check"
-                                class="w-4 h-4 text-brand shrink-0 mt-0.5"></i> Buscas clases con juegos y a su ritmo.</li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 class="font-bold text-agency-900 mb-2 text-sm">Formato:</h4>
-                    <p class="text-slate-600 text-sm font-medium">Clases 1 a 1 por Zoom. Los padres reciben el progreso y los materiales.</p>
-                </div>
-                <a href="ingles-para-ninos/" class="inline-flex items-center gap-2 text-agency-900 font-bold text-sm hover:text-brand transition-colors">Ver todo sobre las clases para niños <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
-            </div>
-        </div>
-
-        <!-- GENERAL -->
-        <div id="content-general">
-            <div class="bg-teal-50 p-8 pb-6 border-b border-teal-100">
-                <p class="text-teal-600 font-bold text-xs uppercase tracking-widest mb-2">Jóvenes y Adultos</p>
-                <h3 class="text-3xl font-brand font-extrabold text-agency-900">General English</h3>
-            </div>
-            <div class="p-8 space-y-6">
-                <p class="text-slate-700 text-sm leading-relaxed font-medium">
-                    Clases prácticas para conversar, entender y expresarte en inglés en tu día a día.
-                </p>
-                <div class="bg-slate-50 p-6 rounded-xl border border-slate-100">
-                    <h4 class="font-bold text-agency-900 mb-3 text-sm">Este plan es ideal si...</h4>
-                    <ul class="space-y-2 text-slate-600 text-sm font-medium">
-                        <li class="flex items-start gap-2"><i data-lucide="check"
-                                class="w-4 h-4 text-brand shrink-0 mt-0.5"></i> Estudiaste gramática pero no logras
-                            hablar con fluidez.</li>
-                        <li class="flex items-start gap-2"><i data-lucide="check"
-                                class="w-4 h-4 text-brand shrink-0 mt-0.5"></i> Te da miedo hablar en inglés.</li>
-                        <li class="flex items-start gap-2"><i data-lucide="check"
-                                class="w-4 h-4 text-brand shrink-0 mt-0.5"></i> Necesitas inglés práctico para
-                            socializar o viajar.</li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 class="font-bold text-agency-900 mb-2 text-sm">Formato:</h4>
-                    <p class="text-slate-600 text-sm font-medium">Clases donde hablas el 80% del tiempo. Tu progreso queda en Notion.</p>
-                </div>
-                <div>
-                    <h4 class="font-bold text-agency-900 mb-3 text-sm">Después del nivel inicial puedes enfocarte en:</h4>
-                    <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
-                        <li class="bg-teal-50 rounded-lg p-3"><strong class="text-agency-900">Inglés conversacional:</strong>
-                            <span class="text-slate-600">hablar con más soltura en tu día a día.</span></li>
-                        <li class="bg-teal-50 rounded-lg p-3"><strong class="text-agency-900">Turismo y viajes:</strong>
-                            <span class="text-slate-600">aeropuertos, hoteles, transporte y restaurantes.</span></li>
-                        <li class="bg-teal-50 rounded-lg p-3"><strong class="text-agency-900">Vida diaria:</strong>
-                            <span class="text-slate-600">conversar con amigos, entender series, canciones y redes.</span></li>
-                        <li class="bg-teal-50 rounded-lg p-3"><strong class="text-agency-900">Laboral básico:</strong>
-                            <span class="text-slate-600">llamadas, correos sencillos y entrevistas iniciales.</span></li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-
-        <!-- PERSONALIZADO -->
-        <div id="content-personalizado">
-            <div class="bg-orange-50 p-8 pb-6 border-b border-orange-100">
-                <p class="text-orange-600 font-bold text-xs uppercase tracking-widest mb-2">Enfoque a medida</p>
-                <h3 class="text-3xl font-brand font-extrabold text-agency-900">Plan Personalizado</h3>
-            </div>
-            <div class="p-8 space-y-6">
-                <!-- TEXTO CORREGIDO EN MODAL -->
-                <p class="text-slate-700 text-sm leading-relaxed font-medium">
-                    Para algo específico: inglés para el trabajo, la universidad, una entrevista o un viaje. Las clases se arman según tus metas y tu ritmo.
-                </p>
-                <div class="bg-slate-50 p-6 rounded-xl border border-slate-100">
-                    <h4 class="font-bold text-agency-900 mb-3 text-sm">Este plan es ideal si...</h4>
-                    <ul class="space-y-2 text-slate-600 text-sm font-medium">
-                        <li class="flex items-start gap-2"><i data-lucide="check"
-                                class="w-4 h-4 text-brand shrink-0 mt-0.5"></i> Tienes entrevistas laborales o
-                            presentaciones próximamente.</li>
-                        <li class="flex items-start gap-2"><i data-lucide="check"
-                                class="w-4 h-4 text-brand shrink-0 mt-0.5"></i> Necesitas apoyo específico para
-                            proyectos universitarios.</li>
-                        <li class="flex items-start gap-2"><i data-lucide="check"
-                                class="w-4 h-4 text-brand shrink-0 mt-0.5"></i> Necesitas el vocabulario de tu profesión.</li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 class="font-bold text-agency-900 mb-2 text-sm">Formato:</h4>
-                    <p class="text-slate-600 text-sm font-medium">Plan flexible. Te preparo antes de tus entrevistas, reuniones o presentaciones.</p>
-                </div>
-            </div>
-        </div>
-
-        <!-- AVIATION -->
-        <div id="content-aviation">
-            <div class="bg-emerald-50 p-8 pb-6 border-b border-emerald-100">
-                <p class="text-emerald-600 font-bold text-xs uppercase tracking-widest mb-2">Tripulantes y Aeronáutica
-                </p>
-                <h3 class="text-3xl font-brand font-extrabold text-agency-900">Aviation English</h3>
-            </div>
-            <div class="p-8 space-y-6">
-                <p class="text-slate-700 text-sm leading-relaxed font-medium">
-                    Inglés técnico y de comunicación para la aviación, con énfasis en la seguridad y la claridad.
-                </p>
-                <div class="bg-slate-50 p-6 rounded-xl border border-slate-100">
-                    <h4 class="font-bold text-agency-900 mb-3 text-sm">Este plan es ideal si...</h4>
-                    <ul class="space-y-2 text-slate-600 text-sm font-medium">
-                        <li class="flex items-start gap-2"><i data-lucide="check"
-                                class="w-4 h-4 text-brand shrink-0 mt-0.5"></i> Eres TCP o personal aeronáutico buscando
-                            mejorar tu nivel.</li>
-                        <li class="flex items-start gap-2"><i data-lucide="check"
-                                class="w-4 h-4 text-brand shrink-0 mt-0.5"></i> Necesitas manejar situaciones no rutinarias y emergencias.</li>
-                        <li class="flex items-start gap-2"><i data-lucide="check"
-                                class="w-4 h-4 text-brand shrink-0 mt-0.5"></i> Te preparas para trabajar en aviación.</li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 class="font-bold text-agency-900 mb-2 text-sm">Formato:</h4>
-                    <p class="text-slate-600 text-sm font-medium">Simulaciones de situaciones a bordo y del trabajo aeronáutico.</p>
-                </div>
-                <a href="aviation-english/" class="inline-flex items-center gap-2 text-agency-900 font-bold text-sm hover:text-brand transition-colors">Ver todo sobre Aviation English <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
-            </div>
-        </div>
-
+    <div id="mobile-menu" class="wrap mobile-menu" hidden>
+      
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#programas">Programas</a>
+      <a href="#preguntas">Preguntas frecuentes</a>
+      <a href="https://hub.learningwkil.com/login">Acceso alumnos (Study Hub)</a>
     </div>
+  </header>
 
-    <!-- MAIN SCRIPT -->
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            // Inicializar Iconos Vectoriales
-            lucide.createIcons();
+  <main>
+    <!-- HERO -->
+    <section class="bg-ink hero">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div>
+            <p class="eyebrow fade">Clases de inglés online · Colombia · A1 a C1</p>
+            <h1 class="display">
+              <span class="line"><span>Deja de estudiar inglés.</span></span>
+              <span class="line"><span><em class="text-lime">Empieza a usarlo</em></span></span>
+              <span class="line"><span>en la vida real.</span></span>
+            </h1>
+            <p class="lead fade">Clases 1 a 1 por Zoom para niños, jóvenes y adultos. Hablas desde la primera clase y practicas entre clases en tu Study Hub.</p>
+            <div class="btns fade">
+              <a href="https://wa.me/573194884943?text=Hola%20Kil%2C%20quiero%20agendar%20mi%20primera%20clase%20gratis." target="_blank" rel="noopener" class="btn btn-lime">Agenda tu primera clase gratis <span class="btn-ico"><i data-lucide="arrow-right"></i></span></a>
+              <a href="#como-funciona" class="btn btn-ghost">Cómo funciona</a>
+            </div>
+            <p class="hero-note fade">50 minutos · Incluye prueba de diagnóstico · Sin compromiso</p>
+          </div>
+          <figure class="hero-photo fade">
+            <img src="Img/img2.jpeg" alt="Kilvin Romero, profesor de inglés de Learning w' Kil, sonriendo al aire libre" width="678" height="904" fetchpriority="high">
+            <span class="badge"><strong>C1</strong>EF SET</span>
+            <span class="chip"><span><i data-lucide="smile"></i></span>Don't forget to smile</span>
+          </figure>
+        </div>
+        <div class="stats">
+          <div><strong>+60</strong><span>estudiantes</span></div>
+          <div><strong>+4</strong><span>años enseñando</span></div>
+          <div><strong>80%</strong><span>de la clase hablando</span></div>
+        </div>
+      </div>
+    </section>
 
-            // Menú móvil
-            const menuToggle = document.getElementById('menu-toggle');
-            const mobileMenu = document.getElementById('mobile-menu');
-            const setMenu = (open) => {
-                mobileMenu.classList.toggle('hidden', !open);
-                menuToggle.setAttribute('aria-expanded', String(open));
-                menuToggle.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
-            };
-            menuToggle.addEventListener('click', () => setMenu(mobileMenu.classList.contains('hidden')));
-            mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+    <!-- LOGROS -->
+    <section class="section bg-cream">
+      <div class="wrap">
+        <div class="head rise">
+          <p class="eyebrow">Lo que vas a lograr</p>
+          <h2 class="title">Hablar, entender y escribir <em class="text-forest">en situaciones reales.</em></h2>
+        </div>
+        <div class="grid-4">
+          <div class="card rise"><span class="ico"><i data-lucide="mic"></i></span><h3>Seguridad al hablar</h3><p>Hablas en cada clase, te equivocas sin presión y te corrijo en el momento.</p></div>
+          <div class="card rise"><span class="ico"><i data-lucide="headphones"></i></span><h3>Comprensión auditiva</h3><p>Escuchas conversaciones, videos y audios de tu nivel hasta entenderlos sin traducir palabra por palabra.</p></div>
+          <div class="card rise"><span class="ico"><i data-lucide="briefcase"></i></span><h3>Inglés para tu trabajo o estudio</h3><p>Correos, presentaciones, entrevistas o clases: practicas lo que vas a necesitar.</p></div>
+          <div class="card rise"><span class="ico"><i data-lucide="message-square"></i></span><h3>Pronunciación</h3><p>Trabajamos los sonidos que más cuestan en español para que te entiendan con facilidad.</p></div>
+        </div>
+      </div>
+    </section>
 
-            // Navbar Scroll
-            const navbar = document.querySelector('nav');
-            window.addEventListener('scroll', () => {
-                if (window.scrollY > 20) {
-                    navbar.classList.add('shadow-sm');
-                } else {
-                    navbar.classList.remove('shadow-sm');
-                }
-            });
+    <!-- SOBRE MÍ -->
+    <section id="sobre-mi" class="section bg-mint">
+      <div class="wrap about">
+        <div class="about-text rise">
+          <p class="eyebrow">Sobre mí</p>
+          <h2 class="title">Kilvin Romero, <em class="text-forest">profesor de inglés.</em></h2>
+          <p>Soy <strong>Kilvin Romero</strong>, profesor de inglés y creador de Learning w' Kil. Doy clases online 1 a 1 desde Colombia.</p>
+          <p>Tengo un <strong>nivel de inglés C1 certificado por EF SET</strong> y un Máster en Educación. En mis clases se aprende hablando: poca teoría, mucha práctica y correcciones en el momento.</p>
+          <p>En más de cuatro años he acompañado a <strong>más de 60 estudiantes particulares</strong> (niños, jóvenes, adultos y personal aeronáutico) a comunicarse con seguridad en inglés.</p>
+          <blockquote class="quote">“Disfruta cada clase mientras sonríes y alcanzas tu meta.”</blockquote>
+        </div>
+        <div class="about-side rise">
+          <div class="avatar">
+            <img src="Img/logo.jpg" alt="Ilustración de Kilvin Romero" width="68" height="68" loading="lazy">
+            <p><strong>Kil</strong>Así me conocen mis estudiantes</p>
+          </div>
+          <h3>Formación</h3>
+          <ul class="credentials">
+            <li><span class="ico"><i data-lucide="graduation-cap"></i></span>Máster en Educación</li>
+            <li><span class="ico"><i data-lucide="award"></i></span>Inglés C1 (EF SET)</li>
+            <li><span class="ico"><i data-lucide="brain"></i></span>Diplomado en Neurotecnología Educativa</li>
+            <li><span class="ico"><i data-lucide="focus"></i></span>Diplomado en educación de estudiantes con TDAH</li>
+            <li><span class="ico"><i data-lucide="users"></i></span>Diplomado en educación de estudiantes con autismo</li>
+            <li><span class="ico"><i data-lucide="book-open"></i></span>Capacitación docente niveles I, II y III</li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-            // Lógica de Modales
-            const modal = document.getElementById('main-modal');
-            const modalBackdrop = document.getElementById('modal-backdrop');
-            const modalContainer = document.getElementById('modal-container');
-            const modalContent = document.getElementById('modal-content');
-            const closeBtn = document.getElementById('modal-close');
-            const modalCta = document.getElementById('modal-cta');
+    <!-- METODOLOGÍA -->
+    <section class="section bg-ink">
+      <div class="wrap">
+        <div class="head rise">
+          <p class="eyebrow">Metodología</p>
+          <h2 class="title">Así son <em class="text-lime">mis clases.</em></h2>
+        </div>
+        <div class="cells rise">
+          <div><span class="ico"><i data-lucide="monitor-play"></i></span><h3>Zoom + Notion</h3><p>Clases en vivo por Zoom. Tus notas, vocabulario, correcciones y progreso quedan guardados en tu propio espacio de Notion.</p></div>
+          <div><span class="ico"><i data-lucide="user-check"></i></span><h3>A tu ritmo</h3><p>Cada clase se prepara según tu nivel, tus metas y lo que te costó la semana anterior.</p></div>
+          <div><span class="ico"><i data-lucide="target"></i></span><h3>Con un objetivo claro</h3><p>Si necesitas inglés para la universidad, un examen, un viaje o tu trabajo, las clases se enfocan en eso.</p></div>
+          <div><span class="ico"><i data-lucide="mic"></i></span><h3>1 hora, 80% hablando</h3><p>Cada clase dura una hora y la mayor parte del tiempo eres tú quien habla. Corrijo sobre la marcha y cada semana tienes ejercicios y pequeñas evaluaciones para medir tu avance.</p></div>
+        </div>
+      </div>
+    </section>
 
-            const waMessages = {
-                'modal-kids': "Hola Kil, quiero reservar una clase para el programa Kids Starter.",
-                'modal-general': "Hola Kil, quiero reservar una clase de General English.",
-                'modal-personalizado': "Hola Kil, me interesa agendar una clase para el Plan Personalizado porque quiero aprender algo específico.",
-                'modal-aviation': "Hola Kil, quiero reservar una clase de Aviation English."
-            };
+    <!-- CÓMO FUNCIONA -->
+    <section id="como-funciona" class="section bg-cream">
+      <div class="wrap">
+        <div class="head rise">
+          <p class="eyebrow">Cómo funciona</p>
+          <h2 class="title">Cuatro pasos <em class="text-forest">para empezar.</em></h2>
+        </div>
+        <ol class="steps">
+          <li class="rise"><span class="num">1</span><h3>Clase gratis</h3><p>50 minutos para conocernos: te cuento cómo trabajo y hacemos una prueba para saber tu nivel.</p></li>
+          <li class="rise"><span class="num">2</span><h3>Tu plan a medida</h3><p>Definimos tus objetivos (un examen, tu trabajo, un viaje o tu día a día) y armamos el plan de estudio, la frecuencia y el horario contigo.</p></li>
+          <li class="rise"><span class="num">3</span><h3>Práctica semanal</h3><p>Clases en vivo por Zoom, ejercicios y pequeñas evaluaciones cada semana. Todo queda organizado en tu espacio de Notion.</p></li>
+          <li class="rise"><span class="num">4</span><h3>Seguimiento y logros</h3><p>Revisamos tu avance con frecuencia y repasamos lo que más te cuesta.</p></li>
+        </ol>
+        <div class="hub-band rise">
+          <div>
+            <p class="eyebrow">Study Hub</p>
+            <h3>Entre clases, <em>practicas en tu Study Hub.</em></h3>
+            <p>Cada alumno tiene su acceso a mi plataforma: unidades de A1 a C1 con conversaciones reales, verbos con audio, ejercicios que se corrigen al instante, juegos y su progreso siempre a la vista. Se instala en el celular como una app.</p>
+            <div class="hub-chips">
+              <span class="chip"><span><i data-lucide="repeat"></i></span>600 verbos con audio</span>
+              <span class="chip"><span><i data-lucide="puzzle"></i></span>Juegos</span>
+              <span class="chip"><span><i data-lucide="trending-up"></i></span>Tu progreso</span>
+            </div>
+          </div>
+          <div class="btns">
+            <a href="https://hub.learningwkil.com/aprender/A1/hello" class="btn btn-lime">Prueba una unidad gratis <span class="btn-ico"><i data-lucide="arrow-right"></i></span></a>
+            <a href="https://hub.learningwkil.com/login" class="btn btn-ghost"><i data-lucide="log-in"></i> Acceso alumnos</a>
+          </div>
+        </div>
+      </div>
+    </section>
 
-            function openModal(triggerId) {
-                const contentId = triggerId.replace('modal-', 'content-');
-                const template = document.getElementById(contentId);
+    <!-- PROGRAMAS -->
+    <section id="programas" class="section bg-white">
+      <div class="wrap">
+        <div class="head center rise">
+          <p class="eyebrow">Programas</p>
+          <h2 class="title">Elige <em class="text-forest">tu programa.</em></h2>
+          <p class="lead">Todos son clases 1 a 1 por Zoom y empiezan con una clase gratis.</p>
+        </div>
+        <div class="programs">
+          <article class="program rise">
+            <div class="program-top"><span class="tag">6 a 12 años</span></div>
+            <h3>Kids Starter</h3>
+            <p class="sub">Inglés para niños</p>
+            <p>Clases con juegos, fotos y canciones para que los niños aprendan inglés y les guste.</p>
+            <h4>Es para ti si…</h4>
+            <ul class="checks"><li><i data-lucide="check"></i><span>Tu hijo se aburre con la enseñanza escolar tradicional.</span></li><li><i data-lucide="check"></i><span>Quieres que desarrolle el oído y la pronunciación.</span></li><li><i data-lucide="check"></i><span>Buscas clases con juegos y a su ritmo.</span></li></ul>
+            <h4>Formato</h4>
+            <p style="margin-top:.6rem;color:var(--moss);font-size:15px">Clases 1 a 1 por Zoom. Los padres reciben el progreso y los materiales.</p>
+            <div class="program-foot">
+              <a href="https://wa.me/573194884943?text=Hola%20Kil%2C%20quiero%20reservar%20una%20clase%20para%20el%20programa%20Kids%20Starter." target="_blank" rel="noopener" class="btn btn-forest btn-sm">Reservar clase</a>
+              <a href="ingles-para-ninos/" class="link-arrow">Ver todo sobre las clases para niños <i data-lucide="arrow-right"></i></a>
+            </div>
+          </article>
+          <article class="program rise">
+            <div class="program-top"><span class="tag">Jóvenes y adultos</span></div>
+            <h3>General English</h3>
+            <p class="sub">Inglés conversacional</p>
+            <p>Inglés para la vida diaria: conversar, viajar y entender series, videos y canciones.</p>
+            <h4>Es para ti si…</h4>
+            <ul class="checks"><li><i data-lucide="check"></i><span>Estudiaste gramática pero no logras hablar con fluidez.</span></li><li><i data-lucide="check"></i><span>Te da miedo hablar en inglés.</span></li><li><i data-lucide="check"></i><span>Necesitas inglés práctico para socializar o viajar.</span></li></ul>
+            <h4>Puedes enfocarte en</h4>
+            <ul class="checks"><li><i data-lucide="check"></i><span><strong>Conversación:</strong> hablar con más soltura en tu día a día.</span></li><li><i data-lucide="check"></i><span><strong>Viajes:</strong> aeropuertos, hoteles, transporte y restaurantes.</span></li><li><i data-lucide="check"></i><span><strong>Vida diaria:</strong> amigos, series, canciones y redes.</span></li><li><i data-lucide="check"></i><span><strong>Trabajo básico:</strong> llamadas, correos sencillos y entrevistas iniciales.</span></li></ul>
+            <h4>Formato</h4>
+            <p style="margin-top:.6rem;color:var(--moss);font-size:15px">Clases donde hablas el 80% del tiempo. Tu progreso queda en Notion.</p>
+            <div class="program-foot">
+              <a href="https://wa.me/573194884943?text=Hola%20Kil%2C%20quiero%20reservar%20una%20clase%20de%20General%20English." target="_blank" rel="noopener" class="btn btn-forest btn-sm">Reservar clase</a>
+              
+            </div>
+          </article>
+          <article class="program rise">
+            <div class="program-top"><span class="tag">A tu medida</span></div>
+            <h3>Plan Personalizado</h3>
+            <p class="sub">Clases a tu medida</p>
+            <p>Para algo específico: inglés para el trabajo, la universidad, una entrevista o un viaje. Las clases se arman según tus metas y tu ritmo.</p>
+            <h4>Es para ti si…</h4>
+            <ul class="checks"><li><i data-lucide="check"></i><span>Tienes entrevistas laborales o presentaciones próximamente.</span></li><li><i data-lucide="check"></i><span>Necesitas apoyo específico para proyectos universitarios.</span></li><li><i data-lucide="check"></i><span>Necesitas el vocabulario de tu profesión.</span></li></ul>
+            <h4>Formato</h4>
+            <p style="margin-top:.6rem;color:var(--moss);font-size:15px">Plan flexible. Te preparo antes de tus entrevistas, reuniones o presentaciones.</p>
+            <div class="program-foot">
+              <a href="https://wa.me/573194884943?text=Hola%20Kil%2C%20me%20interesa%20el%20Plan%20Personalizado%20porque%20quiero%20aprender%20algo%20espec%C3%ADfico." target="_blank" rel="noopener" class="btn btn-forest btn-sm">Reservar clase</a>
+              
+            </div>
+          </article>
+          <article class="program rise">
+            <div class="program-top"><span class="tag">Tripulantes y aviación</span></div>
+            <h3>Aviation English</h3>
+            <p class="sub">Inglés aeronáutico</p>
+            <p>Inglés técnico y de comunicación para tripulantes (TCP) y personal aeronáutico, con énfasis en la seguridad y la claridad.</p>
+            <h4>Es para ti si…</h4>
+            <ul class="checks"><li><i data-lucide="check"></i><span>Eres TCP o personal aeronáutico y quieres mejorar tu nivel.</span></li><li><i data-lucide="check"></i><span>Necesitas manejar situaciones no rutinarias y emergencias.</span></li><li><i data-lucide="check"></i><span>Te preparas para trabajar en aviación.</span></li></ul>
+            <h4>Formato</h4>
+            <p style="margin-top:.6rem;color:var(--moss);font-size:15px">Simulaciones de situaciones a bordo y del trabajo aeronáutico.</p>
+            <div class="program-foot">
+              <a href="https://wa.me/573194884943?text=Hola%20Kil%2C%20quiero%20reservar%20una%20clase%20de%20Aviation%20English." target="_blank" rel="noopener" class="btn btn-forest btn-sm">Reservar clase</a>
+              <a href="aviation-english/" class="link-arrow">Ver todo sobre Aviation English <i data-lucide="arrow-right"></i></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-                if (template) {
-                    modalContent.innerHTML = template.innerHTML;
+    <!-- PREGUNTAS -->
+    <section id="preguntas" class="section bg-cream">
+      <div class="wrap wrap-narrow">
+        <div class="head center rise">
+          <p class="eyebrow">Preguntas frecuentes</p>
+          <h2 class="title">Lo que más <em class="text-forest">me preguntan.</em></h2>
+        </div>
+        <div class="faq">
+        <details open>
+          <summary>¿La primera clase es gratis? <i data-lucide="chevron-down"></i></summary>
+          <p>Sí. Es una clase de 50 minutos en la que te cuento cómo trabajo y hacemos una prueba para saber tu nivel. No tienes que seguir si no quieres.</p>
+        </details>
+        <details>
+          <summary>¿Cuánto cuestan las clases? <i data-lucide="chevron-down"></i></summary>
+          <p>El valor depende del programa y de cuántas clases tomes a la semana. Escríbeme por WhatsApp, cuéntame tu objetivo y te recomiendo el plan que mejor se adapta a ti.</p>
+        </details>
+        <details>
+          <summary>¿Cuánto dura cada clase y cuántas son a la semana? <i data-lucide="chevron-down"></i></summary>
+          <p>Cada clase dura 1 hora, en vivo por Zoom. Normalmente recomiendo entre 2 y 3 clases por semana, según el programa y tus metas.</p>
+        </details>
+        <details>
+          <summary>¿Qué horarios manejas? <i data-lucide="chevron-down"></i></summary>
+          <p>El horario lo acordamos juntos, según tu disponibilidad. Lo mismo para cancelar o reprogramar una clase: se coordina directamente conmigo.</p>
+        </details>
+        <details>
+          <summary>¿Cómo puedo pagar? <i data-lucide="chevron-down"></i></summary>
+          <p>Puedes pagar por Nequi, transferencia Bancolombia o PayPal.</p>
+        </details>
+        <details>
+          <summary>¿Puedo tomar clases si vivo fuera de Colombia? <i data-lucide="chevron-down"></i></summary>
+          <p>¡Claro! Las clases son 100% online, así que puedes estudiar desde cualquier país. Ajustamos el horario a tu zona y puedes pagar por PayPal.</p>
+        </details>
+        <details>
+          <summary>¿Qué necesito para empezar? <i data-lucide="chevron-down"></i></summary>
+          <p>Solo un computador o celular con internet, Zoom y ganas de hablar. Tus apuntes, vocabulario y progreso quedan organizados en un espacio de Notion que preparo para ti.</p>
+        </details>
+        </div>
+      </div>
+    </section>
 
-                    // Re-renderizar iconos en el modal
-                    lucide.createIcons({ root: modalContent });
+    <section class="section bg-forest cta">
+      <div class="wrap wrap-narrow">
+        <p class="eyebrow">Primera clase gratis</p>
+        <h2 class="display" style="margin-top:1rem">Empieza con <em>una clase gratis.</em></h2>
+        <p class="lead">Escríbeme por WhatsApp, cuéntame qué necesitas y agendamos tu primera clase.</p>
+        <div class="btns"><a href="https://wa.me/573194884943?text=Hola%20Kil%2C%20quiero%20agendar%20mi%20primera%20clase%20gratis." target="_blank" rel="noopener" class="btn btn-lime">Escribir por WhatsApp <span class="btn-ico"><i data-lucide="arrow-right"></i></span></a></div>
+        <p class="note">50 minutos · Prueba de diagnóstico incluida</p>
+      </div>
+    </section>
+  </main>
 
-                    const message = waMessages[triggerId] || "Hola Kil, quiero agendar mi clase.";
-                    modalCta.href = `https://wa.me/573194884943?text=${encodeURIComponent(message)}`;
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a href="#top" class="brand"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#0c180a"/><rect x="13" y="12" width="6.5" height="24" rx="1" fill="#86b25b"/><path d="M21.5 23.2 31.6 12h7.6L29.1 23.2Z" fill="#86b25b"/><path d="M21.5 24.8h7.6L39.2 36h-7.6Z" fill="#86b25b"/></svg><span>Learning w' Kil</span></a>
+          <p class="footer-about">Clases de inglés online 1 a 1 con Kilvin Romero, desde Colombia. Don't forget to smile.</p>
+        </div>
+        <div>
+          <h4>Programas</h4>
+          <ul>
+            <li><a href="ingles-para-ninos/">Inglés para niños</a></li>
+            <li><a href="#programas">General English</a></li>
+            <li><a href="#programas">Plan Personalizado</a></li>
+            <li><a href="aviation-english/">Aviation English</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contacto</h4>
+          <ul>
+            <li><a href="https://wa.me/573194884943" target="_blank" rel="noopener"><i data-lucide="phone"></i> +57 319 488 4943</a></li>
+            <li><a href="mailto:learningwkil@gmail.com"><i data-lucide="mail"></i> learningwkil@gmail.com</a></li>
+            <li><a href="https://instagram.com/learningw_kil" target="_blank" rel="noopener"><i data-lucide="instagram"></i> @learningw_kil</a></li>
+            <li><a href="https://hub.learningwkil.com/login"><i data-lucide="log-in"></i> Study Hub (alumnos)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Learning w' Kil · Hecho en Colombia</span>
+        <a href="https://hub.learningwkil.com/privacidad">Privacidad</a>
+      </div>
+    </div>
+  </footer>
 
-                    modal.classList.remove('hidden');
-                    modal.classList.add('flex');
-
-                    modalContainer.classList.remove('modal-enter');
-                    void modalContainer.offsetWidth; // Trigger reflow
-                    modalContainer.classList.add('modal-enter');
-
-                    document.body.style.overflow = 'hidden';
-                }
-            }
-
-            function closeModal() {
-                modal.classList.add('hidden');
-                modal.classList.remove('flex');
-                document.body.style.overflow = '';
-            }
-
-            let lastTrigger = null;
-
-            document.querySelectorAll('[data-modal-trigger]').forEach(card => {
-                // Accesibles con teclado (Tab + Enter/Espacio)
-                card.setAttribute('role', 'button');
-                card.setAttribute('tabindex', '0');
-                card.classList.add('focus:outline-none', 'focus-visible:ring-4', 'focus-visible:ring-brand/40');
-
-                const open = (e) => {
-                    e.preventDefault();
-                    lastTrigger = card;
-                    openModal(card.getAttribute('data-modal-trigger'));
-                    closeBtn.focus();
-                };
-                card.addEventListener('click', open);
-                card.addEventListener('keydown', (e) => {
-                    if (e.key === 'Enter' || e.key === ' ') open(e);
-                });
-            });
-
-            const closeAndRestoreFocus = () => {
-                closeModal();
-                if (lastTrigger) lastTrigger.focus();
-            };
-
-            closeBtn.addEventListener('click', closeAndRestoreFocus);
-            modalBackdrop.addEventListener('click', closeAndRestoreFocus);
-            document.addEventListener('keydown', (e) => {
-                if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
-                    closeAndRestoreFocus();
-                }
-            });
-        });
-    </script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      lucide.createIcons();
+      // Menú del celular
+      var t = document.getElementById('menu-toggle'), m = document.getElementById('mobile-menu');
+      function set(open) { m.hidden = !open; t.setAttribute('aria-expanded', String(open)); t.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú'); }
+      t.addEventListener('click', function () { set(m.hidden); });
+      m.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { set(false); }); });
+      // Línea bajo el menú al bajar
+      var nav = document.querySelector('.nav');
+      window.addEventListener('scroll', function () { nav.classList.toggle('is-scrolled', window.scrollY > 10); }, { passive: true });
+      // Año automático
+      document.querySelectorAll('[data-year]').forEach(function (el) { el.textContent = new Date().getFullYear(); });
+      // Bloques que aparecen al bajar
+      var items = document.querySelectorAll('.rise');
+      if (!('IntersectionObserver' in window)) { items.forEach(function (el) { el.classList.add('is-in'); }); return; }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } });
+      }, { threshold: 0.12 });
+      items.forEach(function (el) { io.observe(el); });
+    });
+  </script>
 </body>
 
 </html>
