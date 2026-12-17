@@ -192,6 +192,9 @@ function articlePage(a, all) {
 
 <head>
   <meta charset="UTF-8">
+  <!-- Google Analytics (solo en la página informativa, no en el Study Hub) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-J22J21S9X7"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-J22J21S9X7');</script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(a.description)}">
